@@ -9,7 +9,7 @@ import { useLang } from "@/lib/useLang";
 // - PAPER_URL: edició en paper a Amazon (KDP). Quan hi sigui, és el botó principal.
 // - KINDLE_URL: edició Kindle a Amazon (de moment només en català).
 // Si tots dos són buits, la pàgina mostra «Aviat a la venda».
-const PAPER_URL: string = "";
+const PAPER_URL: string = "https://www.amazon.es/dp/840995673X";
 const KINDLE_URL: string = "https://www.amazon.es/dp/B0HJRQ81NB";
 
 // Cobertes a /public/llibre-coberta-ca.jpg i /public/llibre-coberta-es.jpg.
