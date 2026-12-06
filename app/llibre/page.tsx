@@ -6,10 +6,11 @@ import { translations } from "@/lib/translations";
 import { useLang } from "@/lib/useLang";
 
 // Enllaços de compra.
-// - PAPER_URL: edició en paper a Amazon (KDP). Quan hi sigui, és el botó principal.
+// - PAPER_URL_CA / PAPER_URL_ES: edició en paper a Amazon (KDP), una per idioma. Quan hi sigui, és el botó principal.
 // - KINDLE_URL: edició Kindle a Amazon (de moment només en català).
 // Si tots dos són buits, la pàgina mostra «Aviat a la venda».
-const PAPER_URL: string = "https://www.amazon.es/dp/840995673X";
+const PAPER_URL_CA: string = "https://www.amazon.es/dp/840995673X";
+const PAPER_URL_ES: string = "https://www.amazon.es/dp/8409959844";
 const KINDLE_URL: string = "https://www.amazon.es/dp/B0HJRQ81NB";
 
 // Cobertes a /public/llibre-coberta-ca.jpg i /public/llibre-coberta-es.jpg.
@@ -46,6 +47,7 @@ export default function LlibrePage() {
   const [lang, setLang] = useLang("ca");
   const t = translations[lang];
   const l = t.llibre;
+  const PAPER_URL = lang === "es" ? PAPER_URL_ES : PAPER_URL_CA;
   const hasPaper = PAPER_URL !== "";
   const hasKindle = KINDLE_URL !== "";
   const primaryClass =
