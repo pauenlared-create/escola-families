@@ -2,7 +2,9 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import PrivacyNote from "@/components/PrivacyNote";
 import SiteHeader from "@/components/SiteHeader";
+import { sendForm } from "@/lib/sendForm";
 import { translations } from "@/lib/translations";
 import { useLang } from "@/lib/useLang";
 import { experiences, type ExperienceTheme } from "@/lib/experiencies";
@@ -56,31 +58,20 @@ export default function ExperienciesPage() {
     setSending(true);
     setError(false);
     try {
-      const res = await fetch("https://formsubmit.co/ajax/hola@escoladefamilies.cat", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Accept: "application/json",
-        },
-        body: JSON.stringify({
-          _subject: `Nova experiència: ${form.school} (${form.town})`,
-          _template: "table",
-          _replyto: form.email,
-          Nom: form.name,
-          Correu: form.email,
-          Signatura: form.signature,
-          Escola: form.school,
-          Població: form.town,
-          "Tipus de centre": form.schoolType,
-          Etapa: form.stage,
-          Temes: themes.map((x) => translations.ca.experiencies[x === "diversity" ? "themeDiversity" : "themeFamilies"]).join(", "),
-          Titular: form.headline,
-          Experiència: form.story,
-          Idioma: lang === "ca" ? "Català" : "Castellà",
-          "Autoritza la publicació": "Sí",
-        }),
+      await sendForm("experience", `Nova experiència: ${form.school} (${form.town})`, {
+        Nom: form.name,
+        email: form.email,
+        Signatura: form.signature,
+        Escola: form.school,
+        Població: form.town,
+        "Tipus de centre": form.schoolType,
+        Etapa: form.stage,
+        Temes: themes.map((x) => translations.ca.experiencies[x === "diversity" ? "themeDiversity" : "themeFamilies"]).join(", "),
+        Titular: form.headline,
+        Experiència: form.story,
+        Idioma: lang === "ca" ? "Català" : "Castellà",
+        "Autoritza la publicació": "Sí",
       });
-      if (!res.ok) throw new Error("Request failed");
       setSent(true);
       setForm(emptyForm);
       setThemes([]);
@@ -287,6 +278,8 @@ export default function ExperienciesPage() {
                   />
                   <span>{e.consent}</span>
                 </label>
+
+                <PrivacyNote form="experience" lang={lang} className="text-[#6B5E72]" linkClassName="text-[#7B5FA3]" />
 
                 {error && <p className="rounded-xl bg-red-50 px-4 py-3 text-sm text-red-700">{e.error}</p>}
 

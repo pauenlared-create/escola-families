@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useSyncExternalStore } from "react";
+import { usePathname } from "next/navigation";
 import type { Lang } from "@/lib/translations";
 
 // Idioma compartido entre páginas: la elección explícita (botones CA/ES) se guarda
@@ -40,6 +41,16 @@ function subscribe(callback: () => void) {
     listeners.delete(callback);
     window.removeEventListener("storage", callback);
   };
+}
+
+/**
+ * Idioma actual para los elementos comunes (pie, aviso de cookies). Solo lo lee:
+ * quien decide el idioma de entrada es cada página con useLang().
+ */
+export function useCurrentLang(): Lang {
+  const pathname = usePathname();
+  const stored = useSyncExternalStore(subscribe, getSnapshot, () => null);
+  return stored ?? (pathname.startsWith("/familyari") ? "es" : "ca");
 }
 
 export function useLang(fallback: Lang): [Lang, (lang: Lang) => void] {

@@ -3,7 +3,9 @@
 
 import { useState } from "react";
 import Image from "next/image";
+import PrivacyNote from "@/components/PrivacyNote";
 import SiteHeader from "@/components/SiteHeader";
+import { sendForm } from "@/lib/sendForm";
 import { translations } from "@/lib/translations";
 import { useLang } from "@/lib/useLang";
 
@@ -24,21 +26,11 @@ export default function Home() {
     setFormSending(true);
     setFormError(false);
     try {
-      const res = await fetch("https://formsubmit.co/ajax/hola@escoladefamilies.cat", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Accept: "application/json",
-        },
-        body: JSON.stringify({
-          name: formState.name,
-          email: formState.email,
-          message: formState.message,
-          _subject: "Nou missatge des de escoladefamilies.cat",
-          _template: "table",
-        }),
+      await sendForm("contact", "Nou missatge des de escoladefamilies.cat", {
+        name: formState.name,
+        email: formState.email,
+        message: formState.message,
       });
-      if (!res.ok) throw new Error("Request failed");
       setFormSent(true);
       setFormState({ name: "", email: "", message: "" });
     } catch {
@@ -357,6 +349,7 @@ export default function Home() {
                       : "Ha habido un problema al enviar el mensaje. Inténtalo de nuevo o escríbenos directamente a hola@escoladefamilies.cat."}
                   </p>
                 )}
+                <PrivacyNote form="contact" lang={lang} className="text-white/85" linkClassName="text-white" />
                 <div className="flex flex-col items-center gap-4 sm:flex-row sm:justify-between">
                   <button
                     type="submit"
