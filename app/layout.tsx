@@ -17,11 +17,11 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Escola de Famílies — Comprendre per connectar",
   description:
-    "Escola de Famílies crea eines i espais per enfortir el vincle entre pares, mares, fills i filles. Descobreix FamilyAri i el programa Families+1.",
+    "Escola de Famílies crea programes, eines i espais perquè infants, famílies i escoles es coneguin, es parlin i caminin junts. Descobreix Families+1, el llibre Famílies que canvien escoles i els nostres recursos.",
   openGraph: {
     title: "Escola de Famílies — Comprendre per connectar",
     description:
-      "FamilyAri i Families+1: eines per comprendre i connectar amb els teus fills i filles.",
+      "Programes, eines i espais perquè infants, famílies i escoles caminin junts.",
     images: ["/hero-familia-sofa.jpg"],
     type: "website",
   },

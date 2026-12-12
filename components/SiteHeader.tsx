@@ -12,14 +12,15 @@ export default function SiteHeader({
 }: {
   lang: Lang;
   setLang: (lang: Lang) => void;
-  nav: { familyari: string; familiesPlus: string; recursos: string; experiencies: string; projecte: string; contacte: string };
+  nav: { families: string; mestres: string; escoles: string; experiencies: string; projecte: string; contacte: string };
 }) {
   const [menuOpen, setMenuOpen] = useState(false);
 
+  // Una entrada per a cada públic. FamilyAri, Families+1 i els recursos són a l'entrada de famílies.
   const links = [
-    { href: "/familyari", label: nav.familyari },
-    { href: "/#families-plus", label: nav.familiesPlus },
-    { href: "/recursos", label: nav.recursos },
+    { href: "/families", label: nav.families },
+    { href: "/mestres", label: nav.mestres },
+    { href: "/escoles", label: nav.escoles },
     { href: "/experiencies", label: nav.experiencies },
     { href: "/#projecte", label: nav.projecte },
     { href: "/#contacte", label: nav.contacte },

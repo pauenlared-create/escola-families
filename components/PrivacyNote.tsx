@@ -12,6 +12,8 @@ const texts = {
       contact: "respondre el teu missatge.",
       experience:
         "revisar l'experiència, contactar amb tu si cal aclarir algun detall i, amb la teva autorització, publicar-la. El nom i el correu no es publiquen. No hi incloguis dades que permetin identificar infants ni altres persones.",
+      loudo:
+        "respondre't i parlar amb tu sobre el disseny de Loudo i la prova pilot. No hi incloguis dades d'alumnes.",
     },
     rights: "Pots demanar l'accés a les teves dades, rectificar-les, suprimir-les o exercir els altres drets escrivint a",
     more: "Més informació a la",
@@ -24,6 +26,8 @@ const texts = {
       contact: "responder a tu mensaje.",
       experience:
         "revisar la experiencia, contactar contigo si hay que aclarar algún detalle y, con tu autorización, publicarla. El nombre y el correo no se publican. No incluyas datos que permitan identificar a niños ni a otras personas.",
+      loudo:
+        "responderte y hablar contigo sobre el diseño de Loudo y la prueba piloto. No incluyas datos de alumnos.",
     },
     rights: "Puedes pedir el acceso a tus datos, rectificarlos, suprimirlos o ejercer los demás derechos escribiendo a",
     more: "Más información en la",
@@ -37,7 +41,7 @@ export default function PrivacyNote({
   className,
   linkClassName,
 }: {
-  form: "contact" | "experience";
+  form: "contact" | "experience" | "loudo";
   lang: Lang;
   className: string;
   linkClassName: string;

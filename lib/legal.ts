@@ -114,6 +114,12 @@ const ca: Record<LegalDocId, LegalDoc> = {
                 "Interès legítim a respondre les consultes que rebem (art. 6.1.f RGPD) o, si demanes un servei en nom propi, mesures prèvies a un contracte (art. 6.1.b RGPD)",
               ],
               [
+                "T'ofereixes a participar en el disseny de Loudo",
+                "Nom, correu electrònic, escola, rol, etapa i, si l'escrius, el missatge. També dades tècniques de l'enviament: adreça IP, ubicació aproximada i navegador",
+                "Respondre't i parlar amb tu sobre el disseny de Loudo i la prova pilot",
+                "El teu consentiment (art. 6.1.a RGPD)",
+              ],
+              [
                 "Ens envies una experiència",
                 "Nom, correu electrònic, signatura, escola, població, tipus de centre, etapa, temes, titular, text i idioma, i la teva autorització per publicar-la. També dades tècniques de l'enviament: adreça IP, ubicació aproximada i navegador",
                 "Revisar-la, contactar amb tu si cal i publicar-la. El nom i el correu no es publiquen",
@@ -174,6 +180,7 @@ const ca: Record<LegalDocId, LegalDoc> = {
           {
             list: [
               "Missatges i consultes: 12 mesos des de l'últim missatge. Si acaben en un encàrrec, conservem la documentació necessària durant els terminis que marca la llei.",
+              "Sol·licituds sobre Loudo: mentre durin el disseny i la prova pilot i 12 mesos més, o fins que ens demanis que les esborrem.",
               "Experiències que no es publiquen: 6 mesos des que les rebem.",
               "Experiències publicades: fins que les retirem o retiris el consentiment. La prova de l'autorització, amb el nom i el correu de qui l'ha enviada, es conserva mentre l'experiència estigui publicada i 3 anys més.",
               "Formspark: els enviaments es desen fins que els esborrem, seguint els terminis anteriors, i després es poden recuperar durant 30 dies. Segons la seva política, l'adreça IP i la ubicació aproximada es conserven 12 mesos. Els enviaments que el filtre descarta com a correu brossa es poden conservar fins a 12 mesos.",
@@ -348,6 +355,12 @@ const es: Record<LegalDocId, LegalDoc> = {
                 "Interés legítimo en responder a las consultas que recibimos (art. 6.1.f RGPD) o, si pides un servicio en nombre propio, medidas previas a un contrato (art. 6.1.b RGPD)",
               ],
               [
+                "Te ofreces a participar en el diseño de Loudo",
+                "Nombre, correo electrónico, escuela, rol, etapa y, si lo escribes, el mensaje. También datos técnicos del envío: dirección IP, ubicación aproximada y navegador",
+                "Responderte y hablar contigo sobre el diseño de Loudo y la prueba piloto",
+                "Tu consentimiento (art. 6.1.a RGPD)",
+              ],
+              [
                 "Nos envías una experiencia",
                 "Nombre, correo electrónico, firma, escuela, población, tipo de centro, etapa, temas, titular, texto e idioma, y tu autorización para publicarla. También datos técnicos del envío: dirección IP, ubicación aproximada y navegador",
                 "Revisarla, contactar contigo si hace falta y publicarla. El nombre y el correo no se publican",
@@ -408,6 +421,7 @@ const es: Record<LegalDocId, LegalDoc> = {
           {
             list: [
               "Mensajes y consultas: 12 meses desde el último mensaje. Si acaban en un encargo, conservamos la documentación necesaria durante los plazos que marca la ley.",
+              "Solicitudes sobre Loudo: mientras duren el diseño y la prueba piloto y 12 meses más, o hasta que nos pidas que las borremos.",
               "Experiencias que no se publican: 6 meses desde que las recibimos.",
               "Experiencias publicadas: hasta que las retiremos o retires el consentimiento. La prueba de la autorización, con el nombre y el correo de quien la ha enviado, se conserva mientras la experiencia esté publicada y 3 años más.",
               "Formspark: los envíos se guardan hasta que los borramos, siguiendo los plazos anteriores, y después se pueden recuperar durante 30 días. Según su política, la dirección IP y la ubicación aproximada se conservan 12 meses. Los envíos que el filtro descarta como spam se pueden conservar hasta 12 meses.",
