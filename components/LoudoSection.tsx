@@ -2,35 +2,32 @@ import Image from "next/image";
 import { audiences } from "@/lib/audiences";
 import type { Lang } from "@/lib/translations";
 
-// Mides dels retalls de les pantalles del prototip (public/loudo).
+// Mides de les pantalles del prototip (public/loudo). Es mostren sempre senceres.
 const sizes: Record<string, [number, number]> = {
-  "pas-avisos": [904, 338],
-  "pas-grup": [904, 248],
-  "pas-fitxa": [1229, 553],
-  "pas-estrelles": [1229, 346],
-  "pas-projectes": [846, 526],
-  "familia-setmana": [390, 1000],
-  "familia-conte": [390, 1000],
+  "grup-avui": [1266, 923],
+  "fitxa-alumne": [1266, 1573],
+  "banc-projectes": [1266, 980],
+  "familia-inici": [390, 1320],
+  "familia-projecte": [390, 1076],
 };
 
-function Screen({ image, full, alt, title, className }: { image: string; full: string; alt: string; title: string; className: string }) {
+function Screen({ image, alt, title, className }: { image: string; alt: string; title: string; className: string }) {
   const [width, height] = sizes[image];
   return (
     <a
-      href={`/loudo/${full}.png`}
+      href={`/loudo/${image}.png`}
       target="_blank"
       rel="noopener"
       title={title}
-      className={`block overflow-x-auto overflow-y-hidden border border-[#E4E7EC] bg-[#F5F6F8] shadow-lg transition-shadow hover:shadow-xl ${className}`}
+      className={`block overflow-hidden border border-[#E4E7EC] bg-[#F5F6F8] shadow-lg transition-shadow hover:shadow-xl ${className}`}
     >
       <Image
         src={`/loudo/${image}.png`}
         alt={alt}
         width={width}
         height={height}
-        sizes={width < 400 ? "270px" : "(min-width: 768px) 680px, 190vw"}
-        // Al mòbil, les pantalles d'ordinador es veuen ampliades i es poden lliscar de costat.
-        className={width < 400 ? "h-auto w-full" : "h-auto w-[190%] max-w-none md:w-full"}
+        sizes={width < 400 ? "270px" : "(min-width: 1024px) 1024px, 100vw"}
+        className="h-auto w-full"
       />
     </a>
   );
@@ -60,22 +57,15 @@ export default function LoudoSection({ lang }: { lang: Lang }) {
       </section>
 
       <section className="bg-white px-6 py-20">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-5xl">
           <h2 className="text-3xl font-bold md:text-4xl">{l.schoolTitle}</h2>
           <p className="mt-3 text-sm italic text-[#7A6F80]">{l.caption}</p>
           <ol className="mt-12 space-y-16 md:space-y-24">
-            {l.steps.map((step, i) => (
-              <li
-                key={step.title}
-                className={`grid items-center gap-6 md:gap-14 ${i % 2 ? "md:grid-cols-[1.7fr_1fr]" : "md:grid-cols-[1fr_1.7fr]"}`}
-              >
-                <div className={i % 2 ? "md:order-2" : ""}>
-                  <h3 className="text-2xl font-bold text-[#4B3A59] md:text-3xl">{step.title}</h3>
-                  <p className="mt-3 text-lg leading-8 text-[#6B5E72]">{step.body}</p>
-                </div>
-                <div className={`min-w-0 ${i % 2 ? "md:order-1" : ""}`}>
-                  <Screen image={step.image} full={step.full} alt={step.alt} title={l.enlarge} className="rounded-xl" />
-                </div>
+            {l.steps.map((step) => (
+              <li key={step.title}>
+                <h3 className="text-2xl font-bold text-[#4B3A59] md:text-3xl">{step.title}</h3>
+                <p className="mt-3 max-w-3xl text-lg leading-8 text-[#6B5E72]">{step.body}</p>
+                <Screen image={step.image} alt={step.alt} title={l.enlarge} className="mt-6 rounded-xl md:mt-8" />
               </li>
             ))}
           </ol>
