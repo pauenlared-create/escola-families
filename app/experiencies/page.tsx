@@ -109,16 +109,21 @@ export default function ExperienciesPage() {
             {e.formTitle}
           </a>
           </div>
-          <div className="relative aspect-[4/3] overflow-hidden rounded-[2rem] shadow-xl">
-            <Image
-              src="/aula-espais.jpg"
-              alt={lang === "ca" ? "Infants treballant per espais en una aula mentre una mestra parla amb una alumna" : "Niños trabajando por espacios en un aula mientras una maestra habla con una alumna"}
-              fill
-              priority
-              sizes="(min-width: 768px) 550px, 100vw"
-              className="object-cover"
-            />
-          </div>
+          <figure>
+            <div className="relative aspect-[4/3] overflow-hidden rounded-[2rem] shadow-xl">
+              <Image
+                src="/aula-espais.jpg"
+                alt={lang === "ca" ? "Infants treballant per espais en una aula mentre una mestra parla amb una alumna" : "Niños trabajando por espacios en un aula mientras una maestra habla con una alumna"}
+                fill
+                priority
+                sizes="(min-width: 768px) 550px, 100vw"
+                className="object-cover"
+              />
+            </div>
+            <figcaption className="mt-3 text-center text-sm italic text-[#7A6F80]">
+              {lang === "ca" ? "Imatge il·lustrativa" : "Imagen ilustrativa"}
+            </figcaption>
+          </figure>
         </div>
       </section>
 
