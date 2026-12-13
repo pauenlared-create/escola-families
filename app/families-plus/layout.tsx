@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Families+1 — Converses que deixen empremta",
     description: "Infants i famílies parlen de l'arribada del primer mòbil i construeixen acords junts, dins de l'escola.",
-    images: ["/families1-infants.png"],
+    images: ["/parlem-pantalles.jpg"],
     type: "website",
   },
 };

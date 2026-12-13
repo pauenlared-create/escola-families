@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     title: "Recursos per parlar del mòbil a casa — Escola de Famílies",
     description:
       "El contracte del primer mòbil, la plantilla d'acord familiar i dotze preguntes per parlar-ne. Materials lliures d'Escola de Famílies.",
-    images: ["/parlem-pantalles.jpg"],
+    images: ["/acord-a-casa.jpg"],
     type: "website",
   },
 };

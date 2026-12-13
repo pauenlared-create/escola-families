@@ -99,8 +99,8 @@ export default function RecursosPage() {
           </div>
           <div className="relative aspect-[4/3] overflow-hidden rounded-[2rem] shadow-xl">
             <Image
-              src="/parlem-pantalles.jpg"
-              alt={lang === "ca" ? "Una família i una mestra parlen de pantalles amb un noi, a l'aula" : "Una familia y una maestra hablan de pantallas con un chico, en el aula"}
+              src="/acord-a-casa.jpg"
+              alt={lang === "ca" ? "Un pare i el seu fill escriuen junts un acord a la taula de la cuina, amb el mòbil apartat" : "Un padre y su hijo escriben juntos un acuerdo en la mesa de la cocina, con el móvil apartado"}
               fill
               priority
               sizes="(min-width: 768px) 550px, 100vw"

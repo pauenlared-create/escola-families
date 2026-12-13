@@ -26,10 +26,22 @@ export default function FamiliesPlusPage() {
       <section className="mx-auto max-w-[75rem] px-6 pt-8 pb-16">
         <SiteHeader lang={lang} setLang={setLang} nav={t.nav} />
 
-        <div className="pt-12 md:pt-16">
+        <div className="grid items-center gap-10 pt-12 md:grid-cols-2 md:gap-12 md:pt-16">
+          <div>
           <p className="mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-[#8B6FA3]">{p.label}</p>
           <h1 className="max-w-4xl text-4xl font-bold leading-tight tracking-tight md:text-5xl">{p.title}</h1>
           <p className="mt-6 max-w-3xl text-lg leading-8 text-[#6B5E72]">{p.lead}</p>
+          </div>
+          <div className="relative aspect-[4/3] overflow-hidden rounded-[2rem] shadow-xl">
+            <Image
+              src="/parlem-pantalles.jpg"
+              alt={lang === "ca" ? "Una família i una mestra parlen de pantalles amb un noi, a l'aula" : "Una familia y una maestra hablan de pantallas con un chico, en el aula"}
+              fill
+              priority
+              sizes="(min-width: 768px) 550px, 100vw"
+              className="object-cover"
+            />
+          </div>
         </div>
 
         <h2 className="mt-14 text-2xl font-bold md:text-3xl">{p.howTitle}</h2>
