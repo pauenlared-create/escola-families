@@ -1,6 +1,5 @@
 "use client";
 
-import ConstruimSection from "@/components/ConstruimSection";
 import LoudoForm from "@/components/LoudoForm";
 import LoudoSection from "@/components/LoudoSection";
 import SiteHeader from "@/components/SiteHeader";
@@ -18,7 +17,6 @@ export default function LoudoPage() {
         <SiteHeader lang={lang} setLang={setLang} nav={translations[lang].nav} />
       </div>
       <LoudoSection lang={lang} />
-      <ConstruimSection lang={lang} />
       <LoudoForm lang={lang} source="loudo" defaultRole={0} />
     </main>
   );

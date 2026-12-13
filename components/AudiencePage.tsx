@@ -20,7 +20,6 @@ export default function AudiencePage({ audience }: { audience: "mestres" | "esco
   const mestres = audience === "mestres" ? audiences[lang].mestres : null;
   const afa = audience === "escoles" ? audiences[lang].escoles : null;
   const loudo = audiences[lang].loudo;
-  const screen = audiences[lang].construim;
   const card = translations[lang].home.cards[mestres ? 1 : 2];
 
   return (
@@ -96,14 +95,14 @@ export default function AudiencePage({ audience }: { audience: "mestres" | "esco
               </div>
               <figure>
                 <Image
-                  src={screen.screens[0].images[0].src}
-                  alt={screen.screens[0].images[0].alt}
-                  width={screen.screens[0].images[0].width}
-                  height={screen.screens[0].images[0].height}
+                  src="/loudo/grup-avui.png"
+                  alt={loudo.screenAlt}
+                  width={1266}
+                  height={923}
                   sizes="(min-width: 768px) 550px, 100vw"
                   className="h-auto w-full rounded-xl border border-[#E4E7EC] shadow-lg"
                 />
-                <figcaption className="mt-3 text-center text-sm italic text-[#7A6F80]">{screen.caption}</figcaption>
+                <figcaption className="mt-3 text-center text-sm italic text-[#7A6F80]">{loudo.caption}</figcaption>
               </figure>
             </div>
           </section>
