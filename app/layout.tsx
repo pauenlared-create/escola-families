@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     title: "Escola de Famílies — Comprendre per connectar",
     description:
       "Programes, eines i espais perquè infants, famílies i escoles caminin junts.",
-    images: ["/hero-familia-sofa.jpg"],
+    images: ["/escola-familia-alumna.jpg"],
     type: "website",
   },
 };

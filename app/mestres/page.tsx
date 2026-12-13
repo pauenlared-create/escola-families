@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Per a mestres — Escola de Famílies",
     description: "Coneix Loudo, l'eina que estem dissenyant perquè cada alumne avanci al seu ritme, i ajuda'ns a fer-la.",
-    images: ["/hero-familia-sofa.jpg"],
+    images: ["/mestre-alumna.jpg"],
     type: "website",
   },
 };

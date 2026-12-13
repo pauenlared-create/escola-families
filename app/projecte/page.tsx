@@ -76,8 +76,12 @@ export default function ProjectePage() {
             </div>
             <div className="relative aspect-[4/3] overflow-hidden rounded-[2rem] shadow-xl">
               <Image
-                src="/families1-families.png"
-                alt={t.familiesPlus.s2imgAlt}
+                src="/sortida-escola.jpg"
+                alt={
+                  lang === "ca"
+                    ? "A la sortida de l'escola, una nena ensenya la seva maqueta a la família i a la mestra"
+                    : "A la salida de la escuela, una niña enseña su maqueta a la familia y a la maestra"
+                }
                 fill
                 priority
                 sizes="(min-width: 768px) 550px, 100vw"

@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     title: "Escoles que inspiren — Famílies que canvien escoles",
     description:
       "Experiències reals de famílies i docents en escoles que atenen bé la diversitat. Perquè altres escoles en prenguin idees.",
-    images: ["/families1-trobada.webp"],
+    images: ["/aula-espais.jpg"],
     type: "website",
   },
 };

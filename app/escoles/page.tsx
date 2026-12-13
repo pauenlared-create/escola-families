@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Per a escoles i AFAs — Escola de Famílies",
     description: "Propostes per atendre cada infant i per acostar les famílies a l'escola.",
-    images: ["/hero-familia-sofa.jpg"],
+    images: ["/families-biblioteca.jpg"],
     type: "website",
   },
 };

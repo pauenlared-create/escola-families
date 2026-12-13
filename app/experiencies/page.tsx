@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import PrivacyNote from "@/components/PrivacyNote";
 import SiteHeader from "@/components/SiteHeader";
@@ -89,7 +90,8 @@ export default function ExperienciesPage() {
         <SiteHeader lang={lang} setLang={setLang} nav={t.nav} />
 
         {/* ── HERO ─────────────────────────────────────────────────────── */}
-        <div className="max-w-3xl pt-16">
+        <div className="grid items-center gap-10 pt-12 md:grid-cols-2 md:gap-12 md:pt-16">
+          <div>
           <span className="mb-4 inline-flex items-center gap-2 rounded-full bg-[#F1E9F7] px-4 py-1.5 text-xs font-bold uppercase tracking-[0.08em] text-[#7B5FA3]">
             <span className="h-1.5 w-1.5 rounded-full bg-[#7B5FA3]" />
             {e.eyebrow}
@@ -106,6 +108,17 @@ export default function ExperienciesPage() {
           >
             {e.formTitle}
           </a>
+          </div>
+          <div className="relative aspect-[4/3] overflow-hidden rounded-[2rem] shadow-xl">
+            <Image
+              src="/aula-espais.jpg"
+              alt={lang === "ca" ? "Infants treballant per espais en una aula mentre una mestra parla amb una alumna" : "Niños trabajando por espacios en un aula mientras una maestra habla con una alumna"}
+              fill
+              priority
+              sizes="(min-width: 768px) 550px, 100vw"
+              className="object-cover"
+            />
+          </div>
         </div>
       </section>
 

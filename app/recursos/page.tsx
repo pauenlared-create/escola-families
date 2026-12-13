@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import SiteHeader from "@/components/SiteHeader";
 import { translations, type Lang } from "@/lib/translations";
@@ -81,7 +82,8 @@ export default function RecursosPage() {
         <SiteHeader lang={lang} setLang={setLang} nav={t.nav} />
 
         {/* ── HERO ─────────────────────────────────────────────────────── */}
-        <div className="max-w-3xl pt-16 pb-12">
+        <div className="grid items-center gap-10 pt-12 md:grid-cols-2 md:gap-12 md:pt-16">
+          <div>
           <span className="mb-4 inline-flex items-center gap-2 rounded-full bg-[#F1E9F7] px-4 py-1.5 text-xs font-bold uppercase tracking-[0.08em] text-[#7B5FA3]">
             <span className="h-1.5 w-1.5 rounded-full bg-[#7B5FA3]" />
             {r.eyebrow}
@@ -93,6 +95,17 @@ export default function RecursosPage() {
           <div className="mt-6 space-y-5 text-lg leading-8 text-[#6B5E72]">
             <p>{r.p1}</p>
             <p>{r.p2}</p>
+          </div>
+          </div>
+          <div className="relative aspect-[4/3] overflow-hidden rounded-[2rem] shadow-xl">
+            <Image
+              src="/parlem-pantalles.jpg"
+              alt={lang === "ca" ? "Una família i una mestra parlen de pantalles amb un noi, a l'aula" : "Una familia y una maestra hablan de pantallas con un chico, en el aula"}
+              fill
+              priority
+              sizes="(min-width: 768px) 550px, 100vw"
+              className="object-cover"
+            />
           </div>
         </div>
       </section>

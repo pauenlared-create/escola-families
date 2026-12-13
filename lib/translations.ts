@@ -18,8 +18,8 @@ export const translations = {
       question: "Per on vols començar?",
       cards: [
         { title: "Famílies", body: "Comprendre els fills i filles, i entendre l'escola.", resources: "Families+1 · Llibre · Recursos", href: "/families", image: "/hero-familia-sofa.jpg", alt: "Mare i filla conversant en un sofà" },
-        { title: "Mestres", body: "Acompanyar cada alumne al seu ritme.", resources: "Loudo · Escoles que inspiren", href: "/mestres", image: "/families1-infants.png", alt: "Una mestra i un grup d'alumnes asseguts en cercle" },
-        { title: "Escoles i AFAs", body: "Acostar les famílies i atendre cada infant.", resources: "Families+1 · Xerrades · Loudo", href: "/escoles", image: "/families1-trobada.webp", alt: "Famílies i alumnes conversant en grups a l'aula" },
+        { title: "Mestres", body: "Acompanyar cada alumne al seu ritme.", resources: "Loudo · Escoles que inspiren", href: "/mestres", image: "/mestre-alumna.jpg", alt: "Un mestre escolta una alumna que li explica els seus dibuixos d'ocells" },
+        { title: "Escoles i AFAs", body: "Acostar les famílies i atendre cada infant.", resources: "Families+1 · Xerrades · Loudo", href: "/escoles", image: "/families-biblioteca.jpg", alt: "Mares, pares i una mestra conversen a la biblioteca de l'escola" },
       ],
       more: "Coneix el projecte",
     },
@@ -335,8 +335,8 @@ export const translations = {
       question: "¿Por dónde quieres empezar?",
       cards: [
         { title: "Familias", body: "Comprender a los hijos e hijas, y entender la escuela.", resources: "Families+1 · Libro · Recursos", href: "/families", image: "/hero-familia-sofa.jpg", alt: "Madre e hija conversando en un sofá" },
-        { title: "Docentes", body: "Acompañar a cada alumno a su ritmo.", resources: "Loudo · Escuelas que inspiran", href: "/mestres", image: "/families1-infants.png", alt: "Una maestra y un grupo de alumnos sentados en círculo" },
-        { title: "Escuelas y AFAs", body: "Acercar a las familias y atender a cada niño.", resources: "Families+1 · Charlas · Loudo", href: "/escoles", image: "/families1-trobada.webp", alt: "Familias y alumnos conversando en grupos en el aula" },
+        { title: "Docentes", body: "Acompañar a cada alumno a su ritmo.", resources: "Loudo · Escuelas que inspiran", href: "/mestres", image: "/mestre-alumna.jpg", alt: "Un maestro escucha a una alumna que le explica sus dibujos de pájaros" },
+        { title: "Escuelas y AFAs", body: "Acercar a las familias y atender a cada niño.", resources: "Families+1 · Charlas · Loudo", href: "/escoles", image: "/families-biblioteca.jpg", alt: "Madres, padres y una maestra conversan en la biblioteca de la escuela" },
       ],
       more: "Conoce el proyecto",
     },
