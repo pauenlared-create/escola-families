@@ -90,7 +90,7 @@ const ca = {
   escoles: {
     eyebrow: "Per a escoles i AFAs",
     title: "Organitzar l'escola perquè atengui cada infant.",
-    lead: "Moltes escoles volen personalitzar l'aprenentatge, però el dia a dia no ho posa fàcil: falta temps i falta una manera de saber on és cada alumne. Us volem acompanyar a fer el pas, i a fer-lo de la mà de les famílies. I si sou una AFA, us ajudem a reunir-les i a acostar-les a l'escola.",
+    lead: "Us acompanyem a personalitzar l'aprenentatge i a fer-ho de la mà de les famílies. I si sou una AFA, us ajudem a reunir-les i a acostar-les a l'escola.",
     cta1: "Coneix Loudo",
     cta2: "Vull participar",
     cta3: "Recursos per al centre",
@@ -120,7 +120,7 @@ const ca = {
         title: "Loudo",
         status: "En desenvolupament",
         body: "Una eina perquè cada alumne avanci al seu ritme, amb un mestre que l'acompanya, i que fa de pont amb les famílies. Busquem escoles per construir-la junts.",
-        href: "#loudo",
+        href: "/loudo",
         cta: "Coneix Loudo",
       },
       {
@@ -324,7 +324,7 @@ const es: typeof ca = {
   escoles: {
     eyebrow: "Para escuelas y AFAs",
     title: "Organizar la escuela para que atienda a cada niño.",
-    lead: "Muchas escuelas quieren personalizar el aprendizaje, pero el día a día no lo pone fácil: falta tiempo y falta una manera de saber dónde está cada alumno. Queremos acompañaros a dar el paso, y a darlo de la mano de las familias. Y si sois un AFA, os ayudamos a reunirlas y a acercarlas a la escuela.",
+    lead: "Os acompañamos a personalizar el aprendizaje y a hacerlo de la mano de las familias. Y si sois un AFA, os ayudamos a reunirlas y a acercarlas a la escuela.",
     cta1: "Conoce Loudo",
     cta2: "Quiero participar",
     cta3: "Recursos para el centro",
@@ -354,7 +354,7 @@ const es: typeof ca = {
         title: "Loudo",
         status: "En desarrollo",
         body: "Una herramienta para que cada alumno avance a su ritmo, con un docente que lo acompaña, y que hace de puente con las familias. Buscamos escuelas para construirla juntos.",
-        href: "#loudo",
+        href: "/loudo",
         cta: "Conoce Loudo",
       },
       {

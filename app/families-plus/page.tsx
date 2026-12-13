@@ -85,7 +85,7 @@ export default function FamiliesPlusPage() {
           {/* CTA Families+1 */}
           <div className="mt-10 text-center">
             <Link
-              href="/#contacte"
+              href="/projecte#contacte"
               className="inline-block rounded-full bg-[#7B5FA3] px-8 py-4 font-semibold text-white shadow-sm hover:bg-[#6A4E8F] transition-colors"
             >
               {t.familiesPlus.ctaContact}

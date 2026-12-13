@@ -84,7 +84,7 @@ export default function LlibrePage() {
                   {l.buyKindle}
                 </a>
               ) : (
-                <Link href="/#contacte" className={primaryClass}>
+                <Link href="/projecte#contacte" className={primaryClass}>
                   {l.soon}
                 </Link>
               )}
@@ -177,7 +177,7 @@ export default function LlibrePage() {
           <h2 className="text-3xl font-bold">{l.closingTitle}</h2>
           <p className="mx-auto mt-4 max-w-2xl text-lg leading-8 text-white/85">{l.closingBody}</p>
           <Link
-            href="/#contacte"
+            href="/projecte#contacte"
             className="mt-8 inline-block rounded-full bg-white px-8 py-3 font-semibold text-[#4B3A59] transition-colors hover:bg-white/90"
           >
             {l.closingCta}

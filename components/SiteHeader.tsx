@@ -12,18 +12,19 @@ export default function SiteHeader({
 }: {
   lang: Lang;
   setLang: (lang: Lang) => void;
-  nav: { families: string; mestres: string; escoles: string; experiencies: string; projecte: string; contacte: string };
+  nav: { families: string; mestres: string; escoles: string; recursos: string; experiencies: string; projecte: string; contacte: string };
 }) {
   const [menuOpen, setMenuOpen] = useState(false);
 
-  // Una entrada per a cada públic. FamilyAri, Families+1 i els recursos són a l'entrada de famílies.
+  // Una entrada per a cada públic, i després el que és comú: recursos, experiències, el projecte i contacte.
   const links = [
     { href: "/families", label: nav.families },
     { href: "/mestres", label: nav.mestres },
     { href: "/escoles", label: nav.escoles },
+    { href: "/recursos", label: nav.recursos },
     { href: "/experiencies", label: nav.experiencies },
-    { href: "/#projecte", label: nav.projecte },
-    { href: "/#contacte", label: nav.contacte },
+    { href: "/projecte", label: nav.projecte },
+    { href: "/projecte#contacte", label: nav.contacte },
   ];
 
   return (
@@ -42,7 +43,7 @@ export default function SiteHeader({
       </div>
 
       {/* Desktop nav */}
-      <nav className="hidden items-center gap-5 text-sm font-medium text-[#5F5267] lg:flex xl:gap-6">
+      <nav className="hidden items-center gap-5 text-sm font-medium text-[#5F5267] xl:flex">
         {links.map((item) => (
           <a key={item.href} href={item.href} className="whitespace-nowrap hover:text-[#7B5FA3] transition-colors">
             {item.label}
@@ -67,7 +68,7 @@ export default function SiteHeader({
       </nav>
 
       {/* Mobile: language + hamburger */}
-      <div className="flex items-center gap-3 lg:hidden">
+      <div className="flex items-center gap-3 xl:hidden">
         <div className="flex overflow-hidden rounded-full border border-[#D5C9E0] bg-white text-xs font-semibold">
           <button
             onClick={() => setLang("ca")}
@@ -96,7 +97,7 @@ export default function SiteHeader({
 
       {/* Mobile menu drawer */}
       {menuOpen && (
-        <nav className="absolute inset-x-6 top-full z-20 mt-4 flex flex-col gap-4 rounded-2xl bg-white p-6 shadow-lg text-sm font-medium text-[#5F5267] lg:hidden">
+        <nav className="absolute inset-x-6 top-full z-20 mt-4 flex flex-col gap-4 rounded-2xl bg-white p-6 shadow-lg text-sm font-medium text-[#5F5267] xl:hidden">
           {links.map((item) => (
             <a
               key={item.href}

@@ -11,6 +11,18 @@ export const translations = {
       projecte: "Sobre el projecte",
       contacte: "Contacte",
     },
+    home: {
+      title: "Escola i família, al costat de cada infant.",
+      lead: "Creem programes, eines i espais perquè cada infant sigui conegut, acompanyat i avanci al seu ritme.",
+      imgAlt: "Una alumna, la seva família i una mestra conversen al voltant d'una taula de l'aula",
+      question: "Per on vols començar?",
+      cards: [
+        { title: "Famílies", body: "Comprendre els fills i filles, i entendre l'escola.", resources: "Families+1 · Llibre · Recursos", href: "/families", image: "/hero-familia-sofa.jpg", alt: "Mare i filla conversant en un sofà" },
+        { title: "Mestres", body: "Acompanyar cada alumne al seu ritme.", resources: "Loudo · Escoles que inspiren", href: "/mestres", image: "/families1-infants.png", alt: "Una mestra i un grup d'alumnes asseguts en cercle" },
+        { title: "Escoles i AFAs", body: "Acostar les famílies i atendre cada infant.", resources: "Families+1 · Xerrades · Loudo", href: "/escoles", image: "/families1-trobada.webp", alt: "Famílies i alumnes conversant en grups a l'aula" },
+      ],
+      more: "Coneix el projecte",
+    },
     hero: {
       subtitle: "Comprendre per connectar",
       h1: "El benestar d'un infant es construeix entre tots.",
@@ -69,7 +81,7 @@ export const translations = {
           when: "Futur",
           status: "En desenvolupament",
           title: "Loudo",
-          body: "Una eina per a mestres i escoles que connecta els projectes, les destreses que s'hi treballen i cada alumne que les desenvolupa. I que fa de pont amb les famílies, perquè puguin veure què fan els seus fills i acompanyar-los des de casa.",
+          body: "Una eina perquè mestres i escoles segueixin el camí de cada alumne, i perquè les famílies l'acompanyin des de casa.",
         },
       ],
       closing: "Ets mestre o formes part d'un equip directiu i vols formar-ne part?",
@@ -168,52 +180,8 @@ export const translations = {
     projecte: {
       label: "Sobre el projecte",
       title: "Per què neix Escola de Famílies?",
-      h3a: "El benestar d'un infant no es construeix en un sol lloc.",
-      p1: "Es construeix a casa, a l'escola i, sobretot, en la relació entre totes dues. I l'infant no és només qui rep l'educació: el que fa, diu i sent també educa i transforma els adults que té al voltant.",
-      p2: "Avui, aquestes tres peces viuen sota pressió. Els infants creixen en un entorn accelerat i ple d'estímuls. Necessiten autonomia i, alhora, límits clars i adults disponibles, i sovint no troben espais on se'ls escolti de veritat.",
-
-      p3: "Les famílies conviuen amb presses, exigències laborals, preocupacions econòmiques i una realitat que canvia a gran velocitat. Moltes vegades eduquem amb referències que vam rebre dels nostres pares i mares i que ja no sempre donen resposta als reptes actuals. Compartim moltes hores amb els fills i filles, però no sempre trobem moments per escoltar-nos de veritat.",
-
-      p4: "I l'escola detecta abans que ningú moltes dificultats, però no les pot abordar sola. Sovint, la relació amb les famílies es redueix a comunicats, reunions puntuals o converses que només arriben quan hi ha un conflicte.",
-
-      p5: "No és fàcil trobar l'equilibri. Però quan infants, famílies i escola es coneixen i es parlen, l'infant està millor.",
-      h3docent: "El que observem cada dia a les escoles",
-      pDoc1: "Com a docents, hem tingut l'oportunitat d'acompanyar infants i adolescents de totes les edats i observar, tant a través de la nostra pròpia experiència com de les converses amb molts altres professionals de l'educació, alguns dels reptes que viuen avui els infants i els adolescents.",
-
-      pDoc2: "Cada vegada trobem més infants molt petits amb dificultats de llenguatge, amb poca tolerància a l'espera o amb menys oportunitats d'haver desenvolupat habilitats motrius bàsiques a través del joc, la manipulació i l'exploració de l'entorn.",
-
-      pDoc3: "A mesura que creixen, també observem nens i nenes que tenen dificultats per relacionar-se, gestionar la frustració, mantenir l'atenció o gaudir d'activitats que requereixen temps, esforç i paciència.",
-
-      pDoc4: "Durant l'adolescència, aquests reptes poden adoptar formes diferents: joves que se senten sols malgrat estar permanentment connectats, que passen moltes hores tancats a la seva habitació, que experimenten ansietat davant les relacions socials o que mostren una creixent desconnexió de la vida familiar.",
-
-      pDoc5: "Les pantalles no són l'única causa d'aquestes situacions ni tots els infants i adolescents les viuen de la mateixa manera. Però cada vegada hi ha més evidències i experiències compartides que ens indiquen que val la pena reflexionar sobre el paper que la tecnologia ocupa a les nostres vides i sobre com podem acompanyar-ne l'ús de manera més conscient.",
-
-      pDoc6: "D'aquesta preocupació, però també de la convicció que ni les famílies ni l'escola no han d'afrontar aquests reptes soles, neix Escola de Famílies.",
-      h3b: "Per això treballem en tres focus",
-      focusWhy: [
-        {
-          title: "Acompanyar les famílies",
-          body: "Educar avui no és una tasca senzilla, i ningú no hauria de fer-ho sol. Creem espais i eines perquè les famílies puguin comprendre millor els seus fills i filles, compartir dubtes i aprendre les unes de les altres.",
-        },
-        {
-          title: "Millorar el sistema educatiu",
-          body: "Moltes escoles encara s'organitzen com si tots els infants aprenguessin el mateix, de la mateixa manera i al mateix ritme. Volem contribuir a una escola que conegui cada alumne i l'atengui de manera individualitzada: tant el que va més ràpid com el que necessita més temps.",
-        },
-        {
-          title: "Enfortir els vincles de la comunitat educativa",
-          body: "Sovint famílies i escola només es parlen quan hi ha un problema. Volem que infants, famílies i mestres es coneguin, s'escoltin i treballin junts, perquè quan la comunitat està connectada, l'infant està millor.",
-        },
-      ],
-      pWay: "En cap dels tres focus no busquem donar receptes. Busquem crear les condicions perquè cadascú pugui comprendre l'altre i trobar el seu propi camí.",
-      h3c: "Un mateix objectiu, diverses iniciatives",
-      p10: "Cada iniciativa d'Escola de Famílies respon a un o més d'aquests focus.",
-      card1title: "FamilyAri",
-      card1body: "Una eina d'acompanyament familiar que ajuda a reflexionar sobre situacions quotidianes relacionades amb la criança, les emocions, els límits, les pantalles o la convivència.",
-      card2title: "Families+1",
-      card2body: "Un programa on infants, famílies i escola es troben: primer escoltem els infants, després les famílies, i finalment construeixen acords junts.",
-      card3title: "Famílies que canvien escoles",
-      card3body: "Un llibre perquè les famílies entenguin com funciona l'escola per dins i, juntes, ajudin a canviar-la perquè tingui en compte cada infant.",
-      closing: "Educar és una tasca compartida. Per això la fem junts.",
+      p1: "El benestar d'un infant es construeix a casa, a l'escola i, sobretot, en la relació entre totes dues. Però avui tothom viu amb presses i sota pressió, i sovint famílies i escola només es parlen quan hi ha un problema.",
+      p2: "Com a docents, ho veiem cada dia: ni les famílies ni l'escola no han d'afrontar soles els reptes dels infants. No volem donar receptes. Volem crear espais on tothom es conegui, s'escolti i treballi junt.",
     },
     contacte: {
       title: "Parlem?",
@@ -361,6 +329,18 @@ export const translations = {
       projecte: "Sobre el proyecto",
       contacte: "Contacto",
     },
+    home: {
+      title: "Escuela y familia, al lado de cada niño.",
+      lead: "Creamos programas, herramientas y espacios para que cada niño sea conocido, acompañado y avance a su ritmo.",
+      imgAlt: "Una alumna, su familia y una maestra conversan alrededor de una mesa del aula",
+      question: "¿Por dónde quieres empezar?",
+      cards: [
+        { title: "Familias", body: "Comprender a los hijos e hijas, y entender la escuela.", resources: "Families+1 · Libro · Recursos", href: "/families", image: "/hero-familia-sofa.jpg", alt: "Madre e hija conversando en un sofá" },
+        { title: "Docentes", body: "Acompañar a cada alumno a su ritmo.", resources: "Loudo · Escuelas que inspiran", href: "/mestres", image: "/families1-infants.png", alt: "Una maestra y un grupo de alumnos sentados en círculo" },
+        { title: "Escuelas y AFAs", body: "Acercar a las familias y atender a cada niño.", resources: "Families+1 · Charlas · Loudo", href: "/escoles", image: "/families1-trobada.webp", alt: "Familias y alumnos conversando en grupos en el aula" },
+      ],
+      more: "Conoce el proyecto",
+    },
     hero: {
       subtitle: "Comprender para conectar",
       h1: "El bienestar de un niño se construye entre todos.",
@@ -419,7 +399,7 @@ export const translations = {
           when: "Futuro",
           status: "En desarrollo",
           title: "Loudo",
-          body: "Una herramienta para docentes y escuelas que conecta los proyectos, las destrezas que se trabajan en ellos y cada alumno que las desarrolla. Y que hace de puente con las familias, para que puedan ver qué hacen sus hijos y acompañarlos desde casa.",
+          body: "Una herramienta para que docentes y escuelas sigan el camino de cada alumno, y para que las familias lo acompañen desde casa.",
         },
       ],
       closing: "¿Eres docente o formas parte de un equipo directivo y quieres formar parte de ello?",
@@ -518,59 +498,12 @@ export const translations = {
     projecte: {
       label: "Sobre el proyecto",
       title: "¿Por qué nace Escola de Famílies?",
-      h3a: "El bienestar de un niño no se construye en un solo lugar.",
-      p1: "Se construye en casa, en la escuela y, sobre todo, en la relación entre ambas. Y el niño no es solo quien recibe la educación: lo que hace, dice y siente también educa y transforma a los adultos que tiene alrededor.",
-      p2: "Hoy, estas tres piezas viven bajo presión. Los niños crecen en un entorno acelerado y lleno de estímulos. Necesitan autonomía y, a la vez, límites claros y adultos disponibles, y a menudo no encuentran espacios donde se les escuche de verdad.",
-
-      p3: "Las familias conviven con prisas, exigencias laborales, preocupaciones económicas y una realidad que cambia a gran velocidad. Muchas veces educamos con referencias que recibimos de nuestros padres y madres y que ya no siempre dan respuesta a los retos actuales. Compartimos muchas horas con nuestros hijos e hijas, pero no siempre encontramos momentos para escucharnos de verdad.",
-
-      p4: "Y la escuela detecta antes que nadie muchas dificultades, pero no puede abordarlas sola. A menudo, la relación con las familias se reduce a comunicados, reuniones puntuales o conversaciones que solo llegan cuando hay un conflicto.",
-
-      p5: "No es fácil encontrar el equilibrio. Pero cuando niños, familias y escuela se conocen y se hablan, el niño está mejor.",
-
-      h3docent: "Lo que observamos cada día en las escuelas",
-
-      pDoc1: "Como docentes, hemos tenido la oportunidad de acompañar a niños, niñas y adolescentes de todas las edades y observar, tanto a través de nuestra propia experiencia como de las conversaciones con muchos otros profesionales de la educación, algunos de los retos que viven hoy los niños, niñas y adolescentes.",
-
-      pDoc2: "Cada vez encontramos más niños y niñas muy pequeños con dificultades de lenguaje, con poca tolerancia a la espera o con menos oportunidades de haber desarrollado habilidades motrices básicas a través del juego, la manipulación y la exploración de su entorno.",
-
-      pDoc3: "A medida que crecen, también observamos niños y niñas que tienen dificultades para relacionarse, gestionar la frustración, mantener la atención o disfrutar de actividades que requieren tiempo, esfuerzo y paciencia.",
-
-      pDoc4: "Durante la adolescencia, estos retos pueden adoptar formas diferentes: jóvenes que se sienten solos a pesar de estar permanentemente conectados, que pasan muchas horas encerrados en su habitación, que experimentan ansiedad ante las relaciones sociales o que muestran una creciente desconexión de la vida familiar.",
-
-      pDoc5: "Las pantallas no son la única causa de estas situaciones ni todos los niños, niñas y adolescentes las viven de la misma manera. Pero cada vez existen más evidencias y experiencias compartidas que nos indican que merece la pena reflexionar sobre el papel que la tecnología ocupa en nuestras vidas y sobre cómo podemos acompañar su uso de una manera más consciente.",
-
-      pDoc6: "De esta preocupación, pero también de la convicción de que ni las familias ni la escuela deben afrontar estos retos solas, nace Escola de Famílies.",
-
-      h3b: "Por eso trabajamos en tres focos",
-      focusWhy: [
-        {
-          title: "Acompañar a las familias",
-          body: "Educar hoy no es una tarea sencilla, y nadie debería hacerlo solo. Creamos espacios y herramientas para que las familias puedan comprender mejor a sus hijos e hijas, compartir dudas y aprender unas de otras.",
-        },
-        {
-          title: "Mejorar el sistema educativo",
-          body: "Muchas escuelas todavía se organizan como si todos los niños aprendieran lo mismo, de la misma manera y al mismo ritmo. Queremos contribuir a una escuela que conozca a cada alumno y lo atienda de manera individualizada: tanto al que va más rápido como al que necesita más tiempo.",
-        },
-        {
-          title: "Fortalecer los vínculos de la comunidad educativa",
-          body: "A menudo familias y escuela solo hablan cuando hay un problema. Queremos que niños, familias y docentes se conozcan, se escuchen y trabajen juntos, porque cuando la comunidad está conectada, el niño está mejor.",
-        },
-      ],
-      pWay: "En ninguno de los tres focos buscamos dar recetas. Buscamos crear las condiciones para que cada uno pueda comprender al otro y encontrar su propio camino.",
-      h3c: "Un mismo objetivo, varias iniciativas",
-      p10: "Cada iniciativa de Escola de Famílies responde a uno o más de estos focos.",
-      card1title: "FamilyAri",
-      card1body: "Una herramienta de acompañamiento familiar que ayuda a reflexionar sobre situaciones cotidianas relacionadas con la crianza, las emociones, los límites, las pantallas o la convivencia.",
-      card2title: "Families+1",
-      card2body: "Un programa donde niños, familias y escuela se encuentran: primero escuchamos a los niños, después a las familias, y finalmente construyen acuerdos juntos.",
-      card3title: "Familias que cambian escuelas",
-      card3body: "Un libro para que las familias entiendan cómo funciona la escuela por dentro y, juntas, ayuden a cambiarla para que tenga en cuenta a cada niño.",
-      closing: "Educar es una tarea compartida. Por eso la hacemos juntos.",
+      p1: "El bienestar de un niño se construye en casa, en la escuela y, sobre todo, en la relación entre ambas. Pero hoy todo el mundo vive con prisas y bajo presión, y a menudo familias y escuela solo se hablan cuando hay un problema.",
+      p2: "Como docentes, lo vemos cada día: ni las familias ni la escuela deben afrontar solas los retos de los niños. No queremos dar recetas. Queremos crear espacios donde todos se conozcan, se escuchen y trabajen juntos.",
     },
     contacte: {
       title: "¿Hablamos?",
-      body: "Si eres docente, formas parte de una escuela o de un AMPA, o simplemente quieres conocer mejor el proyecto, nos encantaría escucharte.",
+      body: "Si eres docente, formas parte de una escuela o de un AFA, o simplemente quieres conocer mejor el proyecto, nos encantaría escucharte.",
       namePlaceholder: "Tu nombre",
       emailPlaceholder: "Tu correo electrónico",
       messagePlaceholder: "Cuéntanos un poco tu contexto o tu consulta…",

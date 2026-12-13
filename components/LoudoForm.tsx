@@ -10,7 +10,7 @@ const empty = { name: "", email: "", school: "", stage: "", message: "" };
 
 /**
  * Formulari «Vull participar» de Loudo: nom, correu, escola, rol, etapa i un camp lliure.
- * `source` diu des de quina entrada arriba (mestres o escoles) i `defaultRole`
+ * `source` diu des de quina entrada arriba (mestres, escoles o la pàgina de Loudo) i `defaultRole`
  * preselecciona el rol més probable d'aquesta entrada.
  */
 export default function LoudoForm({
@@ -19,7 +19,7 @@ export default function LoudoForm({
   defaultRole,
 }: {
   lang: Lang;
-  source: "mestres" | "escoles";
+  source: "mestres" | "escoles" | "loudo";
   defaultRole: number;
 }) {
   const f = audiences[lang].form;

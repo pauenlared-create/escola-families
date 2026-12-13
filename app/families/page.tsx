@@ -81,7 +81,7 @@ export default function FamiliesPage() {
           <p className="text-2xl font-bold text-[#4B3A59] md:text-3xl">{f.closingTitle}</p>
           <p className="mt-4 text-lg text-[#6B5E72]">{f.closingBody}</p>
           <Link
-            href="/#contacte"
+            href="/projecte#contacte"
             className="mt-8 inline-block rounded-full bg-[#7B5FA3] px-8 py-3 font-semibold text-white shadow-sm hover:bg-[#6A4E8F] transition-colors"
           >
             {f.closingCta}

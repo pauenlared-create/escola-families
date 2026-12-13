@@ -158,7 +158,7 @@ export default function RecursosPage() {
             {r.closingBody}
           </p>
           <Link
-            href="/#contacte"
+            href="/projecte#contacte"
             className="mt-8 inline-block rounded-full bg-white px-8 py-3 font-semibold text-[#4B3A59] transition-colors hover:bg-white/90"
           >
             {r.closingCta}

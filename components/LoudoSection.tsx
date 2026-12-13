@@ -2,7 +2,7 @@ import Image from "next/image";
 import { audiences } from "@/lib/audiences";
 import type { Lang } from "@/lib/translations";
 
-// Presentació de Loudo a les entrades de mestres i escoles. És un prototip:
+// Presentació de Loudo, a la seva pàgina. És un prototip:
 // el text el presenta com a tal. Les pantalles i la invitació són a ConstruimSection.
 export default function LoudoSection({ lang }: { lang: Lang }) {
   const l = audiences[lang].loudo;
@@ -14,7 +14,7 @@ export default function LoudoSection({ lang }: { lang: Lang }) {
           <Image src="/loudo/logo-loudo.png" alt={l.eyebrow} width={640} height={549} sizes="160px" className="h-auto w-32 md:w-40" />
           <span className="rounded-full bg-[#FDF1E2] px-3 py-1 text-xs font-semibold text-[#A9661A]">{l.badge}</span>
         </div>
-        <h2 className="mt-8 max-w-4xl text-3xl font-bold md:text-4xl">{l.title}</h2>
+        <h1 className="mt-8 max-w-4xl text-3xl font-bold md:text-5xl md:leading-tight">{l.title}</h1>
 
         {/* El repte */}
         <div className="mt-12 grid gap-10 md:grid-cols-[1fr_1.4fr]">
