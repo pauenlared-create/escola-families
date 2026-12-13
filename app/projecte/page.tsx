@@ -57,7 +57,7 @@ export default function ProjectePage() {
 
       <main className="min-h-screen bg-[#FAF7F2] text-[#2F2633]">
 
-        <section className="mx-auto flex max-w-6xl flex-col px-6 pt-8">
+        <section className="mx-auto flex max-w-[75rem] flex-col px-6 pt-8">
 
           <SiteHeader lang={lang} setLang={setLang} nav={t.nav} />
 

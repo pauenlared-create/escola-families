@@ -26,7 +26,7 @@ export default function AudiencePage({ audience }: { audience: "mestres" | "esco
     <main className="min-h-screen bg-[#FAF7F2] text-[#2F2633]">
       <style>{`html { scroll-behavior: smooth; }`}</style>
 
-      <section className="mx-auto flex max-w-6xl flex-col px-6 pt-8 pb-20">
+      <section className="mx-auto flex max-w-[75rem] flex-col px-6 pt-8 pb-20">
         <SiteHeader lang={lang} setLang={setLang} nav={translations[lang].nav} />
 
         <div className="grid items-center gap-10 pt-12 md:grid-cols-2 md:gap-12 md:pt-16">

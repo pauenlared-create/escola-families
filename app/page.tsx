@@ -32,7 +32,7 @@ export default function Home() {
 
   return (
     <main className="min-h-screen bg-[#FAF7F2] text-[#2F2633]">
-      <section className="mx-auto flex max-w-6xl flex-col px-6 pt-8 pb-24">
+      <section className="mx-auto flex max-w-[75rem] flex-col px-6 pt-8 pb-24">
         <SiteHeader lang={lang} setLang={setLang} nav={t.nav} />
 
         <div className="grid items-center gap-10 pt-12 md:grid-cols-[1fr_1.15fr] md:gap-12 md:pt-16">

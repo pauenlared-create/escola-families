@@ -13,7 +13,7 @@ export default function LoudoPage() {
   return (
     <main className="min-h-screen bg-[#FAF7F2] text-[#2F2633]">
       <style>{`html { scroll-behavior: smooth; }`}</style>
-      <div className="mx-auto max-w-6xl px-6 pt-8 pb-8">
+      <div className="mx-auto max-w-[75rem] px-6 pt-8 pb-8">
         <SiteHeader lang={lang} setLang={setLang} nav={translations[lang].nav} />
       </div>
       <LoudoSection lang={lang} />

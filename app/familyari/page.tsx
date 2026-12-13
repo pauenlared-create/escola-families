@@ -17,7 +17,7 @@ export default function FamilyAriPage() {
 
   return (
     <main className="min-h-screen bg-[#FAF7F2] text-[#2F2633]">
-      <section className="mx-auto flex max-w-6xl flex-col px-6 pt-8 pb-16">
+      <section className="mx-auto flex max-w-[75rem] flex-col px-6 pt-8 pb-16">
         <SiteHeader lang={lang} setLang={setLang} nav={t.nav} />
 
         {/* ── HERO ─────────────────────────────────────────────────────── */}

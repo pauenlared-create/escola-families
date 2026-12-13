@@ -23,7 +23,7 @@ export default function FamiliesPage() {
 
   return (
     <main className="min-h-screen bg-[#FAF7F2] text-[#2F2633]">
-      <section className="mx-auto flex max-w-6xl flex-col px-6 pt-8 pb-20">
+      <section className="mx-auto flex max-w-[75rem] flex-col px-6 pt-8 pb-20">
         <SiteHeader lang={lang} setLang={setLang} nav={t.nav} />
 
         <div className="grid items-center gap-12 pt-16 md:grid-cols-2">

@@ -75,7 +75,7 @@ export default function LegalPage({ doc }: { doc: LegalDocId }) {
 
   return (
     <main className="min-h-screen bg-[#FAF7F2] text-[#2F2633]">
-      <div className="mx-auto max-w-6xl px-6 pt-8 pb-20">
+      <div className="mx-auto max-w-[75rem] px-6 pt-8 pb-20">
         <SiteHeader lang={lang} setLang={setLang} nav={translations[lang].nav} />
 
         <article className="mx-auto mt-16 max-w-4xl rounded-[2rem] bg-white p-6 shadow-sm md:p-12">
