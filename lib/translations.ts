@@ -90,7 +90,7 @@ export const translations = {
     familyari: {
       label: "Per al dia a dia",
       title: "FamilyAri",
-      eyebrow: "L'amic expert en neurodesenvolupament",
+      eyebrow: "Assistent experta en neurodesenvolupament i psicologia evolutiva",
       h3: "Perquè educar avui no és una tasca senzilla.",
       lead: "FamilyAri t'acompanya en el dia a dia amb l'educació dels teus fills i filles.",
       p1: "FamilyAri t'ajuda a entendre què hi ha darrere del seu comportament i a trobar respostes adaptades a la realitat de la teva família.",
@@ -407,7 +407,7 @@ export const translations = {
     familyari: {
       label: "Para el día a día",
       title: "FamilyAri",
-      eyebrow: "El amigo experto en neurodesarrollo",
+      eyebrow: "Asistente experta en neurodesarrollo y psicología evolutiva",
       h3: "Porque educar hoy no es una tarea sencilla.",
       lead: "FamilyAri te acompaña en el día a día con la educación de tus hijos e hijas.",
       p1: "FamilyAri te ayuda a entender qué hay detrás de su comportamiento y a encontrar respuestas adaptadas a la realidad de tu familia.",
