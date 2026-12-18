@@ -16,8 +16,8 @@ export default function FamiliesPlusPage() {
   const p = t.familiesPlus;
 
   const sessions = [
-    { title: p.s1title, body: p.s1body, src: "/families1-infants.png", alt: p.s1imgAlt, color: "text-[#7B5FA3]" },
-    { title: p.s2title, body: p.s2body, src: "/families1-families.png", alt: p.s2imgAlt, color: "text-[#3D7A4C]" },
+    { title: p.s1title, body: p.s1body, src: "/families1-infants.jpg", alt: p.s1imgAlt, color: "text-[#7B5FA3]" },
+    { title: p.s2title, body: p.s2body, src: "/families1-families.jpg", alt: p.s2imgAlt, color: "text-[#3D7A4C]" },
     { title: p.s3title, body: p.s3body, src: "/families1-trobada.webp", alt: p.s3imgAlt, color: "text-[#A9661A]" },
   ];
 

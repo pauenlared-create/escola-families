@@ -10,8 +10,8 @@ import { useLang } from "@/lib/useLang";
 
 // Una foto per a cada trobada de Families+1
 const photos = [
-  { src: "/families1-infants.png", alt: "s1imgAlt" },
-  { src: "/families1-families.png", alt: "s2imgAlt" },
+  { src: "/families1-infants.jpg", alt: "s1imgAlt" },
+  { src: "/families1-families.jpg", alt: "s2imgAlt" },
   { src: "/families1-trobada.webp", alt: "s3imgAlt" },
 ] as const;
 
