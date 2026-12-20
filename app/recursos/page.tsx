@@ -35,6 +35,38 @@ function DownloadIcon() {
   );
 }
 
+function RecursCard({ item, lang, cta }: { item: Recurs; lang: Lang; cta: string }) {
+  return (
+    <article
+      className="flex flex-col h-full rounded-[1.5rem] bg-[#FAF7F2] p-7 shadow-sm"
+    >
+      <span
+        className="inline-block h-1.5 w-12 rounded-full"
+        style={{ backgroundColor: item.accent }}
+      />
+      <h3
+        className="mt-5 text-2xl font-bold leading-snug"
+        style={{ color: item.accent }}
+      >
+        {item.title}
+      </h3>
+      <p className="mt-2 text-sm font-semibold uppercase tracking-[0.08em] text-[#8B6FA3]">
+        {item.meta}
+      </p>
+      <p className="mt-4 flex-1 leading-7 text-[#6B5E72]">{item.body}</p>
+      <a
+        href={item.files[lang]}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="mt-6 inline-flex items-center justify-center gap-2 rounded-full bg-[#7B5FA3] px-6 py-3 font-semibold text-white shadow-sm transition-colors hover:bg-[#6A4E8F]"
+      >
+        <DownloadIcon />
+        {cta}
+      </a>
+    </article>
+  );
+}
+
 export default function RecursosPage() {
   const [lang, setLang] = useLang("ca");
   const t = translations[lang];
@@ -76,6 +108,30 @@ export default function RecursosPage() {
     },
   ];
 
+  const butxaca: Recurs = {
+    id: "butxaca",
+    files: {
+      ca: "/recursos/preguntes-de-butxaca.pdf",
+      es: "/recursos/preguntas-de-bolsillo.pdf",
+    },
+    title: r.card4Title,
+    meta: r.card4Meta,
+    body: r.card4Body,
+    accent: "#4E9A61",
+  };
+
+  const tutoria: Recurs = {
+    id: "tutoria",
+    files: {
+      ca: "/recursos/preguntes-tutoria-individual.pdf",
+      es: "/recursos/preguntas-tutoria-individual.pdf",
+    },
+    title: r.card5Title,
+    meta: r.card5Meta,
+    body: r.card5Body,
+    accent: "#7B5FA3",
+  };
+
   return (
     <main className="min-h-screen bg-[#FAF7F2] text-[#2F2633]">
       <section className="mx-auto flex max-w-[75rem] flex-col px-6 pt-8 pb-16">
@@ -92,10 +148,6 @@ export default function RecursosPage() {
             {r.title}
           </h1>
           <p className="mt-6 text-lg leading-8 text-[#6B5E72]">{r.lead}</p>
-          <div className="mt-6 space-y-5 text-lg leading-8 text-[#6B5E72]">
-            <p>{r.p1}</p>
-            <p>{r.p2}</p>
-          </div>
           </div>
           <div className="relative aspect-[4/3] overflow-hidden rounded-[2rem] shadow-xl">
             <Image
@@ -112,37 +164,25 @@ export default function RecursosPage() {
 
       {/* ── ELS RECURSOS ───────────────────────────────────────────────── */}
       <section className="bg-white px-6 py-16">
-        <div className="mx-auto grid max-w-6xl gap-8 md:grid-cols-3">
+        <div id="mobil" className="mx-auto max-w-6xl scroll-mt-8">
+          <h2 className="text-3xl font-bold">{r.mobileTitle}</h2>
+          <p className="mt-4 max-w-3xl text-lg leading-8 text-[#6B5E72]">{r.mobileLead}</p>
+        </div>
+        <div className="mx-auto mt-10 grid max-w-6xl gap-8 md:grid-cols-3">
           {recursos.map((item) => (
-            <article
-              key={item.id}
-              className="flex flex-col rounded-[1.5rem] bg-[#FAF7F2] p-7 shadow-sm"
-            >
-              <span
-                className="inline-block h-1.5 w-12 rounded-full"
-                style={{ backgroundColor: item.accent }}
-              />
-              <h2
-                className="mt-5 text-2xl font-bold leading-snug"
-                style={{ color: item.accent }}
-              >
-                {item.title}
-              </h2>
-              <p className="mt-2 text-sm font-semibold uppercase tracking-[0.08em] text-[#8B6FA3]">
-                {item.meta}
-              </p>
-              <p className="mt-4 flex-1 leading-7 text-[#6B5E72]">{item.body}</p>
-              <a
-                href={item.files[lang]}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-6 inline-flex items-center justify-center gap-2 rounded-full bg-[#7B5FA3] px-6 py-3 font-semibold text-white shadow-sm transition-colors hover:bg-[#6A4E8F]"
-              >
-                <DownloadIcon />
-                {r.cta}
-              </a>
-            </article>
+            <RecursCard key={item.id} item={item} lang={lang} cta={r.cta} />
           ))}
+        </div>
+
+        <div className="mx-auto mt-16 grid max-w-6xl gap-x-8 gap-y-16 md:grid-cols-2">
+          <div id="escola" className="flex scroll-mt-8 flex-col">
+            <h2 className="mb-8 text-3xl font-bold">{r.schoolTitle}</h2>
+            <RecursCard item={butxaca} lang={lang} cta={r.cta} />
+          </div>
+          <div id="mestres" className="flex scroll-mt-8 flex-col">
+            <h2 className="mb-8 text-3xl font-bold">{r.teachersTitle}</h2>
+            <RecursCard item={tutoria} lang={lang} cta={r.cta} />
+          </div>
         </div>
       </section>
 

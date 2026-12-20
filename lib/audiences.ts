@@ -18,8 +18,8 @@ const ca = {
     lead: "Educar avui no és senzill, i ningú no hauria de fer-ho sol. Aquí trobareu les eines i els espais que hem creat per acompanyar-vos a casa i per acostar-vos a l'escola.",
     items: [
       {
-        title: "Recursos per parlar del mòbil",
-        body: "El contracte del primer mòbil, una plantilla d'acord familiar i dotze preguntes per parlar-ne. Lliures i sense registre.",
+        title: "Recursos per a casa i per a l'escola",
+        body: "El contracte del primer mòbil, una plantilla d'acord familiar i preguntes per portar a la tutoria o a les portes obertes. Lliures i sense registre.",
         href: "/recursos",
         cta: "Veure els recursos",
       },
@@ -71,6 +71,12 @@ const ca = {
     moreTitle: "També per a mestres",
     more: [
       {
+        title: "Preguntes per a la tutoria individual",
+        body: "Vint-i-cinc preguntes per conèixer millor cada alumne. Un PDF lliure, llest per imprimir.",
+        href: "/recursos#mestres",
+        cta: "Veure el recurs",
+      },
+      {
         title: "Mestres que canvien escoles",
         status: "En preparació",
         body: "Un nou llibre i un programa per passar de les idees a l'acció: com organitzar l'aula i l'escola perquè cada infant avanci al seu ritme.",
@@ -114,7 +120,7 @@ const ca = {
       },
       {
         title: "Recursos per compartir",
-        body: "El contracte del primer mòbil, una plantilla d'acord familiar i dotze preguntes per parlar-ne. Els podeu fer arribar a les famílies, lliures i sense registre.",
+        body: "El contracte del primer mòbil, una plantilla d'acord familiar i preguntes per a les famílies i per a la tutoria individual. Lliures i sense registre.",
         href: "/recursos",
         cta: "Veure els recursos",
       },
@@ -277,8 +283,8 @@ const es: typeof ca = {
     lead: "Educar hoy no es sencillo, y nadie debería hacerlo solo. Aquí encontraréis las herramientas y los espacios que hemos creado para acompañaros en casa y acercaros a la escuela.",
     items: [
       {
-        title: "Recursos para hablar del móvil",
-        body: "El contrato del primer móvil, una plantilla de acuerdo familiar y doce preguntas para hablarlo. Libres y sin registro.",
+        title: "Recursos para casa y para la escuela",
+        body: "El contrato del primer móvil, una plantilla de acuerdo familiar y preguntas para llevar a la tutoría o a las puertas abiertas. Libres y sin registro.",
         href: "/recursos",
         cta: "Ver los recursos",
       },
@@ -330,6 +336,12 @@ const es: typeof ca = {
     moreTitle: "También para docentes",
     more: [
       {
+        title: "Preguntas para la tutoría individual",
+        body: "Veinticinco preguntas para conocer mejor a cada alumno. Un PDF libre, listo para imprimir.",
+        href: "/recursos#mestres",
+        cta: "Ver el recurso",
+      },
+      {
         title: "Maestros que cambian escuelas",
         status: "En preparación",
         body: "Un nuevo libro y un programa para pasar de las ideas a la acción: cómo organizar el aula y la escuela para que cada niño avance a su ritmo.",
@@ -373,7 +385,7 @@ const es: typeof ca = {
       },
       {
         title: "Recursos para compartir",
-        body: "El contrato del primer móvil, una plantilla de acuerdo familiar y doce preguntas para hablarlo. Podéis hacerlos llegar a las familias, libres y sin registro.",
+        body: "El contrato del primer móvil, una plantilla de acuerdo familiar y preguntas para las familias y para la tutoría individual. Libres y sin registro.",
         href: "/recursos",
         cta: "Ver los recursos",
       },
