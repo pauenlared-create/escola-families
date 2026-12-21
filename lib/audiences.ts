@@ -146,6 +146,7 @@ const ca = {
     decree: "I tot això ja ho demana el currículum: personalitzar l'aprenentatge i fer un seguiment de cada alumne (Decret 175/2022).",
     problem: {
       title: "El problema: una escola pensada perquè tothom faci el mateix",
+      teaser: "El problema no és d'una escola ni d'un mestre: és del model.",
       lead: "Els alumnes d'un grup fan el mateix, alhora i al mateix ritme. Però cadascun és en un punt diferent.",
       items: [
         { title: "El nivell és una mitjana.", body: "Uns no hi arriben i d'altres s'avorreixen." },
@@ -154,11 +155,11 @@ const ca = {
         { title: "El mestre no pot atendre vint-i-cinc ritmes alhora.", body: "Pot adaptar la feina per a dos o tres alumnes. La resta continua fent el mateix." },
         { title: "Cada mestre fa el que pot, pel seu compte.", body: "Entre burocràcia, informes i canvis de currículum, no queda temps per construir una línia d'escola ni per posar el focus on ha de ser: en els infants." },
       ],
-      closing: "El problema no és d'una escola ni d'un mestre: és del model.",
     },
     solution: {
       title: "La solució: l'aprenentatge individualitzat",
-      lead: "Cada alumne avança des del seu punt de partida, amb un seguiment constant. No vol dir un mestre per a cada alumne, ni que cadascú faci el que vulgui. Han de canviar tres coses alhora:",
+      teaser: "Cada alumne avança des del seu punt de partida, amb un seguiment constant.",
+      lead: "No vol dir un mestre per a cada alumne, ni que cadascú faci el que vulgui. Han de canviar tres coses alhora:",
       items: [
         { title: "L'organització", body: "Franges llargues, grups que no depenen de l'edat i materials per treballar amb autonomia, sols o en grup." },
         { title: "L'atenció a cada infant", body: "Tutories individuals i una relació propera amb les famílies." },
@@ -167,8 +168,9 @@ const ca = {
     },
     together: {
       title: "Individualitzat no vol dir sol",
+      teaser: "Avançar al propi ritme no és treballar aïllat.",
       body: [
-        "Avançar al propi ritme no és treballar aïllat. Cada infant té un mestre que el coneix i companys amb qui parla, coopera i aprèn a conviure.",
+        "Cada infant té un mestre que el coneix i companys amb qui parla, coopera i aprèn a conviure.",
         "Ara que la intel·ligència artificial pot donar respostes a l'instant, això és més important que mai. Escoltar, posar-se d'acord, equivocar-se davant dels altres i tornar-ho a provar només s'aprèn amb persones.",
         "Per això Loudo no posa una màquina entre el mestre i l'infant: li treu feina de sobre perquè tingui més temps per ser-hi.",
       ],
@@ -397,6 +399,7 @@ const es: typeof ca = {
     decree: "Y todo esto ya lo pide el currículo: personalizar el aprendizaje y hacer un seguimiento de cada alumno (Decreto 175/2022 de Cataluña).",
     problem: {
       title: "El problema: una escuela pensada para que todos hagan lo mismo",
+      teaser: "El problema no es de una escuela ni de un docente: es del modelo.",
       lead: "Los alumnos de un grupo hacen lo mismo, a la vez y al mismo ritmo. Pero cada uno está en un punto distinto.",
       items: [
         { title: "El nivel es una media.", body: "Unos no llegan y otros se aburren." },
@@ -405,11 +408,11 @@ const es: typeof ca = {
         { title: "El docente no puede atender veinticinco ritmos a la vez.", body: "Puede adaptar el trabajo para dos o tres alumnos. El resto sigue haciendo lo mismo." },
         { title: "Cada docente hace lo que puede, por su cuenta.", body: "Entre burocracia, informes y cambios de currículo, no queda tiempo para construir una línea de escuela ni para poner el foco donde debe estar: en los niños." },
       ],
-      closing: "El problema no es de una escuela ni de un docente: es del modelo.",
     },
     solution: {
       title: "La solución: el aprendizaje individualizado",
-      lead: "Cada alumno avanza desde su punto de partida, con un seguimiento constante. No significa un docente para cada alumno, ni que cada uno haga lo que quiera. Tienen que cambiar tres cosas a la vez:",
+      teaser: "Cada alumno avanza desde su punto de partida, con un seguimiento constante.",
+      lead: "No significa un docente para cada alumno, ni que cada uno haga lo que quiera. Tienen que cambiar tres cosas a la vez:",
       items: [
         { title: "La organización", body: "Franjas largas, grupos que no dependen de la edad y materiales para trabajar con autonomía, solos o en grupo." },
         { title: "La atención a cada niño", body: "Tutorías individuales y una relación cercana con las familias." },
@@ -418,8 +421,9 @@ const es: typeof ca = {
     },
     together: {
       title: "Individualizado no significa solo",
+      teaser: "Avanzar al propio ritmo no es trabajar aislado.",
       body: [
-        "Avanzar al propio ritmo no es trabajar aislado. Cada niño tiene un docente que lo conoce y compañeros con quienes habla, coopera y aprende a convivir.",
+        "Cada niño tiene un docente que lo conoce y compañeros con quienes habla, coopera y aprende a convivir.",
         "Ahora que la inteligencia artificial puede dar respuestas al instante, esto es más importante que nunca. Escuchar, ponerse de acuerdo, equivocarse delante de los demás y volver a intentarlo solo se aprende con personas.",
         "Por eso Loudo no pone una máquina entre el docente y el niño: le quita trabajo de encima para que tenga más tiempo para estar ahí.",
       ],
