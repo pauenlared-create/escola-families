@@ -30,7 +30,7 @@ function Screen({ image, alt, title, className }: { image: string; alt: string; 
   );
 }
 
-// Loudo: primer el llibre, després què fa. És un prototip i es presenta com a tal.
+// Loudo: el problema, la solució i com ho fa possible. El llibre, al final. És un prototip i es presenta com a tal.
 export default function LoudoSection({ lang }: { lang: Lang }) {
   const l = audiences[lang].loudo;
   const h2 = "text-3xl font-bold md:text-4xl";
@@ -46,42 +46,43 @@ export default function LoudoSection({ lang }: { lang: Lang }) {
           </div>
           <h1 className="mt-8 max-w-4xl text-4xl font-bold leading-tight tracking-tight md:text-5xl">{l.title}</h1>
           <p className="mt-6 max-w-2xl text-lg leading-8 text-[#6B5E72]">{l.lead}</p>
-          <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-            <a href="#llibre" className="rounded-full bg-[#7B5FA3] px-8 py-3 text-center font-semibold text-white shadow-sm transition-colors hover:bg-[#6A4E8F]">
-              {l.ctaBook}
-            </a>
-            <a href="#participa" className="rounded-full bg-white px-8 py-3 text-center font-semibold text-[#4B3A59] shadow-sm transition-colors hover:bg-[#F8F4FB]">
-              {l.cta}
-            </a>
-          </div>
+          <a href="#participa" className="mt-8 inline-block rounded-full bg-[#7B5FA3] px-8 py-3 font-semibold text-white shadow-sm transition-colors hover:bg-[#6A4E8F]">
+            {l.cta}
+          </a>
         </div>
       </section>
 
-      {/* ── EL LLIBRE I LES CINC CLAUS ── */}
-      <section id="llibre" className="bg-[#F3EEF7] px-6 py-16">
+      {/* ── EL PROBLEMA ── */}
+      <section className="bg-white px-6 py-20">
         <div className="mx-auto max-w-6xl">
-          <div className="grid items-center gap-10 md:grid-cols-[auto_1fr] md:gap-14">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src={lang === "es" ? "/llibre-coberta-es.jpg" : "/llibre-coberta-ca.jpg"}
-              alt={l.book.coverAlt}
-              className="w-36 rounded-md shadow-xl md:w-44"
-            />
-            <div>
-              <h2 className={h2}>{l.book.title}</h2>
-              <p className="mt-5 max-w-3xl text-lg leading-8 text-[#6B5E72]">{l.book.body}</p>
-              <p className="mt-4 leading-7 text-[#4B3A59]">
-                <span className="font-semibold">{l.book.keysTitle}:</span> {l.book.keys.join(" · ")}
-              </p>
-              <Link
-                href="/llibre"
-                className="mt-7 inline-block rounded-full bg-[#7B5FA3] px-8 py-3 font-semibold text-white shadow-sm transition-colors hover:bg-[#6A4E8F]"
-              >
-                {l.book.cta}
-              </Link>
-            </div>
-          </div>
+          <h2 className={h2}>{l.problem.title}</h2>
+          <p className="mt-5 max-w-3xl text-lg leading-8 text-[#6B5E72]">{l.problem.lead}</p>
+          <ul className="mt-10 grid gap-x-12 gap-y-8 md:grid-cols-2">
+            {l.problem.items.map((item) => (
+              <li key={item.title} className="border-t border-[#E4DBEB] pt-5 last:md:col-span-2">
+                <h3 className="text-xl font-bold text-[#4B3A59]">{item.title}</h3>
+                <p className="mt-2 max-w-3xl leading-7 text-[#6B5E72]">{item.body}</p>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-10 text-xl font-bold text-[#7B5FA3]">{l.problem.closing}</p>
+        </div>
+      </section>
 
+      {/* ── LA SOLUCIÓ ── */}
+      <section className="bg-[#F3EEF7] px-6 py-20">
+        <div className="mx-auto max-w-6xl">
+          <h2 className={h2}>{l.solution.title}</h2>
+          <p className="mt-5 max-w-3xl text-lg leading-8 text-[#6B5E72]">{l.solution.lead}</p>
+          <ol className="mt-10 grid gap-6 md:grid-cols-3">
+            {l.solution.items.map((item, i) => (
+              <li key={item.title} className="rounded-[1.5rem] bg-white p-7 shadow-sm">
+                <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#7B5FA3] text-sm font-bold text-white">{i + 1}</span>
+                <h3 className="mt-4 text-xl font-bold text-[#4B3A59]">{item.title}</h3>
+                <p className="mt-2 leading-7 text-[#6B5E72]">{item.body}</p>
+              </li>
+            ))}
+          </ol>
         </div>
       </section>
 
@@ -89,6 +90,7 @@ export default function LoudoSection({ lang }: { lang: Lang }) {
       <section id="que-fa" className="bg-white px-6 py-20">
         <div className="mx-auto max-w-6xl">
           <h2 className={h2}>{l.does.title}</h2>
+          <p className="mt-5 max-w-3xl text-lg leading-8 text-[#6B5E72]">{l.does.lead}</p>
 
           <h3 className="mt-10 text-2xl font-bold text-[#4B3A59]">{l.does.day.title}</h3>
           <p className="mt-3 max-w-3xl text-lg leading-8 text-[#6B5E72]">{l.does.day.body}</p>
@@ -115,13 +117,11 @@ export default function LoudoSection({ lang }: { lang: Lang }) {
                 <p className="mt-3 leading-7 text-[#6B5E72]">{l.leo.body}</p>
               </div>
             </div>
-            {l.does.cards.map((card) => (
-              <div key={card.title}>
-                <span className="block h-1.5 w-12 rounded-full bg-[#4E9A61]" />
-                <h3 className="mt-5 text-xl font-bold text-[#4B3A59]">{card.title}</h3>
-                <p className="mt-3 leading-7 text-[#6B5E72]">{card.body}</p>
-              </div>
-            ))}
+            <div>
+              <span className="block h-1.5 w-12 rounded-full bg-[#4E9A61]" />
+              <h3 className="mt-5 text-xl font-bold text-[#4B3A59]">{l.does.shared.title}</h3>
+              <p className="mt-3 leading-7 text-[#6B5E72]">{l.does.shared.body}</p>
+            </div>
           </div>
         </div>
       </section>
@@ -160,5 +160,30 @@ export default function LoudoSection({ lang }: { lang: Lang }) {
       </section>
 
     </>
+  );
+}
+
+// El llibre va al final, després del formulari, per a qui vulgui aprofundir-hi.
+export function LoudoBook({ lang }: { lang: Lang }) {
+  const { book } = audiences[lang].loudo;
+
+  return (
+    <section className="px-6 pb-20">
+      <div className="mx-auto grid max-w-4xl items-center gap-8 md:grid-cols-[auto_1fr] md:gap-12">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={lang === "es" ? "/llibre-coberta-es.jpg" : "/llibre-coberta-ca.jpg"}
+          alt={book.coverAlt}
+          className="w-32 rounded-md shadow-xl"
+        />
+        <div>
+          <h2 className="text-2xl font-bold">{book.title}</h2>
+          <p className="mt-3 leading-7 text-[#6B5E72]">{book.body}</p>
+          <Link href="/llibre" className="mt-4 inline-block font-semibold text-[#7B5FA3] underline underline-offset-4 hover:text-[#6A4E8F]">
+            {book.cta}
+          </Link>
+        </div>
+      </div>
+    </section>
   );
 }

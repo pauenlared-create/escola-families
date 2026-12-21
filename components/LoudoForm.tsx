@@ -69,6 +69,11 @@ export default function LoudoForm({
       <div className="mx-auto max-w-4xl rounded-[2rem] bg-[#7B5FA3] p-8 text-white md:p-10">
         <h2 className="text-center text-3xl font-bold">{f.title}</h2>
         <p className="mt-4 text-center text-lg leading-8 text-white/85">{f.lead}</p>
+        <ul className="mx-auto mt-6 max-w-2xl list-disc space-y-2 pl-5 leading-7 text-white/90">
+          {f.questions.map((question) => (
+            <li key={question}>{question}</li>
+          ))}
+        </ul>
 
         {sent ? (
           <div className="mt-8 rounded-2xl bg-white/20 p-6 text-center" role="status">

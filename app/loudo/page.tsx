@@ -1,7 +1,7 @@
 "use client";
 
 import LoudoForm from "@/components/LoudoForm";
-import LoudoSection from "@/components/LoudoSection";
+import LoudoSection, { LoudoBook } from "@/components/LoudoSection";
 import SiteHeader from "@/components/SiteHeader";
 import { translations } from "@/lib/translations";
 import { useLang } from "@/lib/useLang";
@@ -18,6 +18,7 @@ export default function LoudoPage() {
       </div>
       <LoudoSection lang={lang} />
       <LoudoForm lang={lang} source="loudo" defaultRole={0} />
+      <LoudoBook lang={lang} />
     </main>
   );
 }
