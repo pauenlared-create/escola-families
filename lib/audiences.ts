@@ -160,9 +160,17 @@ const ca = {
       title: "La solució: l'aprenentatge individualitzat",
       lead: "Cada alumne avança des del seu punt de partida, amb un seguiment constant. No vol dir un mestre per a cada alumne, ni que cadascú faci el que vulgui. Han de canviar tres coses alhora:",
       items: [
-        { title: "L'organització", body: "Franges llargues, grups que no depenen de l'edat i materials per treballar sol." },
+        { title: "L'organització", body: "Franges llargues, grups que no depenen de l'edat i materials per treballar amb autonomia, sols o en grup." },
         { title: "L'atenció a cada infant", body: "Tutories individuals i una relació propera amb les famílies." },
         { title: "La personalització", body: "Cada alumne tria part del que fa, i sempre se sap on és i què necessita." },
+      ],
+    },
+    together: {
+      title: "Individualitzat no vol dir sol",
+      body: [
+        "Avançar al propi ritme no és treballar aïllat. Cada infant té un mestre que el coneix i companys amb qui parla, coopera i aprèn a conviure.",
+        "Ara que la intel·ligència artificial pot donar respostes a l'instant, això és més important que mai. Escoltar, posar-se d'acord, equivocar-se davant dels altres i tornar-ho a provar només s'aprèn amb persones.",
+        "Per això Loudo no posa una màquina entre el mestre i l'infant: li treu feina de sobre perquè tingui més temps per ser-hi.",
       ],
     },
     book: {
@@ -195,7 +203,7 @@ const ca = {
         {
           image: "projecte-passos",
           title: "Un projecte, tres versions",
-          body: "Bàsica, mitjana i avançada: els passos són els mateixos i canvia el repte.",
+          body: "Bàsica, mitjana i avançada: els passos són els mateixos i canvia el repte. Es pot fer sol, en petit grup o en gran grup.",
           alt: "Projecte «Els ocells del pati» en versió avançada: sis passos, amb els criteris d'èxit i les evidències de cadascun",
         },
         {
@@ -403,9 +411,17 @@ const es: typeof ca = {
       title: "La solución: el aprendizaje individualizado",
       lead: "Cada alumno avanza desde su punto de partida, con un seguimiento constante. No significa un docente para cada alumno, ni que cada uno haga lo que quiera. Tienen que cambiar tres cosas a la vez:",
       items: [
-        { title: "La organización", body: "Franjas largas, grupos que no dependen de la edad y materiales para trabajar solo." },
+        { title: "La organización", body: "Franjas largas, grupos que no dependen de la edad y materiales para trabajar con autonomía, solos o en grupo." },
         { title: "La atención a cada niño", body: "Tutorías individuales y una relación cercana con las familias." },
         { title: "La personalización", body: "Cada alumno elige parte de lo que hace, y siempre se sabe dónde está y qué necesita." },
+      ],
+    },
+    together: {
+      title: "Individualizado no significa solo",
+      body: [
+        "Avanzar al propio ritmo no es trabajar aislado. Cada niño tiene un docente que lo conoce y compañeros con quienes habla, coopera y aprende a convivir.",
+        "Ahora que la inteligencia artificial puede dar respuestas al instante, esto es más importante que nunca. Escuchar, ponerse de acuerdo, equivocarse delante de los demás y volver a intentarlo solo se aprende con personas.",
+        "Por eso Loudo no pone una máquina entre el docente y el niño: le quita trabajo de encima para que tenga más tiempo para estar ahí.",
       ],
     },
     book: {
@@ -438,7 +454,7 @@ const es: typeof ca = {
         {
           image: "projecte-passos",
           title: "Un proyecto, tres versiones",
-          body: "Básica, media y avanzada: los pasos son los mismos y cambia el reto.",
+          body: "Básica, media y avanzada: los pasos son los mismos y cambia el reto. Se puede hacer solo, en grupo pequeño o en gran grupo.",
           alt: "Proyecto «Los pájaros del patio» en versión avanzada: seis pasos, con los criterios de éxito y las evidencias de cada uno",
         },
         {

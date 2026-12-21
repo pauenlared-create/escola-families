@@ -86,6 +86,18 @@ export default function LoudoSection({ lang }: { lang: Lang }) {
         </div>
       </section>
 
+      {/* ── INDIVIDUALITZAT NO VOL DIR SOL ── */}
+      <section className="px-6 py-20">
+        <div className="mx-auto max-w-3xl">
+          <h2 className={h2}>{l.together.title}</h2>
+          <div className="mt-6 space-y-5 text-lg leading-8 text-[#6B5E72]">
+            {l.together.body.map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* ── QUÈ FA LOUDO ── */}
       <section id="que-fa" className="bg-white px-6 py-20">
         <div className="mx-auto max-w-6xl">
