@@ -137,36 +137,76 @@ const ca = {
   loudo: {
     eyebrow: "Loudo",
     badge: "Prototip en desenvolupament",
-    title: "Una eina perquè cada alumne avanci al seu ritme, amb un mestre que l'acompanya.",
-    lead: "En una aula hi ha vint-i-cinc punts de partida diferents. Loudo ajuda el mestre a saber on és cada infant.",
+    title: "Cada infant al seu ritme, amb un mestre que l'acompanya.",
+    teaser: "Una eina perquè cada alumne avanci al seu ritme, amb un mestre que l'acompanya.",
+    lead: "Loudo és l'eina que ho fa possible. Però la manera de treballar va primer: una sense l'altra no funciona.",
+    ctaBook: "Comença pel llibre",
     cta: "Vull participar",
     caption: "Prototip en desenvolupament. Les dades són inventades.",
     enlarge: "Obre la pantalla a mida completa",
-    screenAlt: "Pantalla «El meu grup avui»: infants que necessiten atenció, tutories del dia i on és cadascú",
-    schoolTitle: "Què fa l'escola amb Loudo",
-    steps: [
-      {
+    decree: "I tot això ja ho demana el currículum: seguiment de cada alumne, materials per a ritmes diferents i avaluació contínua (Decret 175/2022, art. 13, 14, 18, 22 i 23).",
+    book: {
+      title: "Abans de Loudo, el llibre",
+      body: "«Famílies que canvien escoles» explica per què l'escola necessita organitzar-se d'una altra manera. És el millor punt de partida, però no cal haver-lo llegit per escriure'ns.",
+      cta: "Coneix el llibre",
+      coverAlt: "Coberta del llibre «Famílies que canvien escoles»",
+      keysTitle: "Les cinc claus de la metodologia",
+      keys: ["La mirada", "L'organització", "Els rols", "El seguiment", "La comunitat"],
+    },
+    does: {
+      title: "Què fa Loudo",
+      day: {
         title: "Comença el dia sabent on és cadascú",
-        body: "El mestre veu qui necessita atenció i per què, quines tutories té avui i en quin espai treballa cada infant.",
-        image: "grup-avui",
-        alt: "Pantalla «El meu grup avui»: infants que necessiten atenció, tutories del dia, on és cadascú i ocupació dels espais",
+        body: "El mestre veu qui necessita atenció i per què, qui espera el seu vistiplau i quines tutories té avui.",
+        alt: "Pantalla «El meu grup avui»: infants que necessiten atenció, feines que esperen el vistiplau i tutories previstes",
       },
-      {
-        title: "Coneix cada alumne",
-        body: "Una sola fitxa amb el que ha après, el pla de la setmana, els projectes, les tutories i les observacions. I passa d'un curs a l'altre.",
-        image: "fitxa-alumne",
-        alt: "Fitxa d'una alumna: estrella de progressió, estrella de treball, pla de treball setmanal, projectes, tutories, observacions i contacte amb la família",
-      },
-      {
-        title: "Ajusta el repte a cada infant",
-        body: "Un mateix projecte amb tres nivells. Loudo en suggereix un segons on és cada infant, i el mestre decideix.",
-        image: "banc-projectes",
-        alt: "Banc de projectes: un projecte amb nivells bàsic, mitjà i avançat, i la llista d'infants del grup amb el nivell suggerit per a cadascun",
-      },
-    ],
-    curriculum: "Basat en el currículum vigent (Decret 175/2022).",
+      screens: [
+        {
+          image: "pantalla-infant",
+          title: "L'infant sap què ha de fer",
+          body: "Tria com vol fer cada projecte, segueix els passos i comprova ell mateix si ho ha fet bé. El mestre l'acompanya.",
+          alt: "Pantalla d'una alumna: els seus projectes, els passos d'«Un conte per als petits», les comprovacions del pas i els missatges amb el mestre",
+        },
+        {
+          image: "fitxa-alumne",
+          title: "El mestre coneix cada infant",
+          body: "On és a cada àrea, què treballa i què li costa. La fitxa passa d'un curs a l'altre.",
+          alt: "Fitxa d'una alumna: estrella de progressió, estrella de treball, nivell de català i competències transversals",
+        },
+        {
+          image: "projecte-passos",
+          title: "Un projecte, tres versions",
+          body: "Bàsica, mitjana i avançada: els passos són els mateixos i canvia el repte.",
+          alt: "Projecte «Els ocells del pati» en versió avançada: sis passos, amb els criteris d'èxit i les evidències de cadascun",
+        },
+        {
+          image: "tancament",
+          title: "El progrés es veu",
+          body: "L'infant explica què ha après i el mestre ho valora. Quan està a punt per al nivell següent, Loudo ho proposa i l'equip ho decideix.",
+          alt: "Tancament d'un projecte: què explica l'alumna, les evidències i les competències consolidades a cada àrea",
+        },
+      ],
+      cards: [
+        {
+          title: "Leo, l'assistent del mestre",
+          body: "Converteix un tema del llibre o una idea en una unitat de treball. És només per al mestre: els infants no fan servir IA, i el dissenyem perquè no rebi dades d'alumnes.",
+        },
+        {
+          title: "Un banc compartit",
+          body: "El que prepara un mestre, ho revisen i ho fan servir tots els de l'etapa.",
+        },
+      ],
+    },
+    works: {
+      title: "Funciona amb el que ja feu",
+      lead: "Llibres, temes o projectes: no cal canviar-ho tot per començar.",
+      years: [
+        { when: "Primer any", body: "Continueu treballant com ara i comenceu el seguiment de cada infant." },
+        { when: "Segon any", body: "Amb el temari a dins, cada infant pot avançar amb més autonomia." },
+      ],
+    },
     familiesTitle: "Què hi veuen les famílies",
-    familiesLead: "Què ha fet el seu fill o filla, com creix i com ajudar-lo des de casa. Al mòbil, sense notes ni comparacions.",
+    familiesLead: "En quins projectes treballa el seu fill o filla, com avança i què en diu el mestre. Al mòbil, sense notes ni comparacions.",
     familiesImages: [
       { image: "familia-inici", alt: "Vista de la família al mòbil: què ha fet la setmana, els projectes, com creix i la propera trobada" },
       { image: "familia-projecte", alt: "Un projecte vist per la família: el repte, què hi aprèn, en quin pas és i com ajudar-la a casa" },
@@ -319,36 +359,76 @@ const es: typeof ca = {
   loudo: {
     eyebrow: "Loudo",
     badge: "Prototipo en desarrollo",
-    title: "Una herramienta para que cada alumno avance a su ritmo, con un docente que lo acompaña.",
-    lead: "En un aula hay veinticinco puntos de partida distintos. Loudo ayuda al docente a saber dónde está cada niño.",
+    title: "Cada niño a su ritmo, con un docente que lo acompaña.",
+    teaser: "Una herramienta para que cada alumno avance a su ritmo, con un docente que lo acompaña.",
+    lead: "Loudo es la herramienta que lo hace posible. Pero la manera de trabajar va primero: una sin la otra no funciona.",
+    ctaBook: "Empieza por el libro",
     cta: "Quiero participar",
     caption: "Prototipo en desarrollo, en catalán. Los datos son inventados.",
     enlarge: "Abre la pantalla a tamaño completo",
-    screenAlt: "Pantalla «Mi grupo hoy»: niños que necesitan atención, tutorías del día y dónde está cada uno",
-    schoolTitle: "Qué hace la escuela con Loudo",
-    steps: [
-      {
+    decree: "Y todo esto ya lo pide el currículo: seguimiento de cada alumno, materiales para ritmos distintos y evaluación continua (Decreto 175/2022 de Cataluña, art. 13, 14, 18, 22 y 23).",
+    book: {
+      title: "Antes de Loudo, el libro",
+      body: "«Familias que cambian escuelas» explica por qué la escuela necesita organizarse de otra manera. Es el mejor punto de partida, pero no hace falta haberlo leído para escribirnos.",
+      cta: "Conoce el libro",
+      coverAlt: "Portada del libro «Familias que cambian escuelas»",
+      keysTitle: "Las cinco claves de la metodología",
+      keys: ["La mirada", "La organización", "Los roles", "El seguimiento", "La comunidad"],
+    },
+    does: {
+      title: "Qué hace Loudo",
+      day: {
         title: "Empieza el día sabiendo dónde está cada uno",
-        body: "El docente ve quién necesita atención y por qué, qué tutorías tiene hoy y en qué espacio trabaja cada niño.",
-        image: "grup-avui",
-        alt: "Pantalla «Mi grupo hoy»: niños que necesitan atención, tutorías del día, dónde está cada uno y ocupación de los espacios",
+        body: "El docente ve quién necesita atención y por qué, quién espera su visto bueno y qué tutorías tiene hoy.",
+        alt: "Pantalla «Mi grupo hoy»: niños que necesitan atención, trabajos que esperan el visto bueno y tutorías previstas",
       },
-      {
-        title: "Conoce a cada alumno",
-        body: "Una sola ficha con lo que ha aprendido, el plan de la semana, los proyectos, las tutorías y las observaciones. Y pasa de un curso a otro.",
-        image: "fitxa-alumne",
-        alt: "Ficha de una alumna: estrella de progresión, estrella de trabajo, plan de trabajo semanal, proyectos, tutorías, observaciones y contacto con la familia",
-      },
-      {
-        title: "Ajusta el reto a cada niño",
-        body: "Un mismo proyecto con tres niveles. Loudo sugiere uno según dónde está cada niño, y el docente decide.",
-        image: "banc-projectes",
-        alt: "Banco de proyectos: un proyecto con niveles básico, medio y avanzado, y la lista de niños del grupo con el nivel sugerido para cada uno",
-      },
-    ],
-    curriculum: "Basado en el currículo vigente (Decreto 175/2022).",
+      screens: [
+        {
+          image: "pantalla-infant",
+          title: "El niño sabe qué tiene que hacer",
+          body: "Elige cómo quiere hacer cada proyecto, sigue los pasos y comprueba él mismo si lo ha hecho bien. El docente lo acompaña.",
+          alt: "Pantalla de una alumna: sus proyectos, los pasos de «Un cuento para los pequeños», las comprobaciones del paso y los mensajes con el docente",
+        },
+        {
+          image: "fitxa-alumne",
+          title: "El docente conoce a cada niño",
+          body: "Dónde está en cada área, qué trabaja y qué le cuesta. La ficha pasa de un curso a otro.",
+          alt: "Ficha de una alumna: estrella de progresión, estrella de trabajo, nivel de catalán y competencias transversales",
+        },
+        {
+          image: "projecte-passos",
+          title: "Un proyecto, tres versiones",
+          body: "Básica, media y avanzada: los pasos son los mismos y cambia el reto.",
+          alt: "Proyecto «Los pájaros del patio» en versión avanzada: seis pasos, con los criterios de éxito y las evidencias de cada uno",
+        },
+        {
+          image: "tancament",
+          title: "El progreso se ve",
+          body: "El niño explica qué ha aprendido y el docente lo valora. Cuando está listo para el nivel siguiente, Loudo lo propone y el equipo lo decide.",
+          alt: "Cierre de un proyecto: qué explica la alumna, las evidencias y las competencias consolidadas en cada área",
+        },
+      ],
+      cards: [
+        {
+          title: "Leo, el asistente del docente",
+          body: "Convierte un tema del libro o una idea en una unidad de trabajo. Es solo para el docente: los niños no usan IA, y lo diseñamos para que no reciba datos de alumnos.",
+        },
+        {
+          title: "Un banco compartido",
+          body: "Lo que prepara un docente lo revisan y lo usan todos los de la etapa.",
+        },
+      ],
+    },
+    works: {
+      title: "Funciona con lo que ya hacéis",
+      lead: "Libros, temas o proyectos: no hace falta cambiarlo todo para empezar.",
+      years: [
+        { when: "Primer año", body: "Seguís trabajando como ahora y empezáis el seguimiento de cada niño." },
+        { when: "Segundo año", body: "Con el temario dentro, cada niño puede avanzar con más autonomía." },
+      ],
+    },
     familiesTitle: "Qué ven las familias",
-    familiesLead: "Qué ha hecho su hijo o hija, cómo crece y cómo ayudarle desde casa. En el móvil, sin notas ni comparaciones.",
+    familiesLead: "En qué proyectos trabaja su hijo o hija, cómo avanza y qué dice el docente. En el móvil, sin notas ni comparaciones.",
     familiesImages: [
       { image: "familia-inici", alt: "Vista de la familia en el móvil: qué ha hecho la semana, los proyectos, cómo crece y el próximo encuentro" },
       { image: "familia-projecte", alt: "Un proyecto visto por la familia: el reto, qué aprende, en qué paso está y cómo ayudarla en casa" },

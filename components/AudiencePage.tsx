@@ -83,7 +83,7 @@ export default function AudiencePage({ audience }: { audience: "mestres" | "esco
                   <Image src="/loudo/logo-loudo.png" alt={loudo.eyebrow} width={640} height={549} sizes="128px" className="h-auto w-28" />
                   <span className="rounded-full bg-[#FDF1E2] px-3 py-1 text-xs font-semibold text-[#A9661A]">{loudo.badge}</span>
                 </div>
-                <h2 className="mt-6 text-3xl font-bold">{loudo.title}</h2>
+                <h2 className="mt-6 text-3xl font-bold">{loudo.teaser}</h2>
                 <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                   <Link href="/loudo" className={primary}>
                     {mestres.cta1}
@@ -96,9 +96,9 @@ export default function AudiencePage({ audience }: { audience: "mestres" | "esco
               <figure>
                 <Image
                   src="/loudo/grup-avui.png"
-                  alt={loudo.screenAlt}
-                  width={1266}
-                  height={923}
+                  alt={loudo.does.day.alt}
+                  width={1800}
+                  height={1062}
                   sizes="(min-width: 768px) 550px, 100vw"
                   className="h-auto w-full rounded-xl border border-[#E4E7EC] shadow-lg"
                 />
