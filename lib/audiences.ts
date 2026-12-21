@@ -168,9 +168,8 @@ const ca = {
     },
     together: {
       title: "Individualitzat no vol dir sol",
-      teaser: "Avançar al propi ritme no és treballar aïllat.",
       body: [
-        "Cada infant té un mestre que el coneix i companys amb qui parla, coopera i aprèn a conviure.",
+        "Avançar al propi ritme no és treballar aïllat. Cada infant té un mestre que el coneix i companys amb qui parla, coopera i aprèn a conviure.",
         "Ara que la intel·ligència artificial pot donar respostes a l'instant, això és més important que mai. Escoltar, posar-se d'acord, equivocar-se davant dels altres i tornar-ho a provar només s'aprèn amb persones.",
         "Per això Loudo no posa una màquina entre el mestre i l'infant: li treu feina de sobre perquè tingui més temps per ser-hi.",
       ],
@@ -421,9 +420,8 @@ const es: typeof ca = {
     },
     together: {
       title: "Individualizado no significa solo",
-      teaser: "Avanzar al propio ritmo no es trabajar aislado.",
       body: [
-        "Cada niño tiene un docente que lo conoce y compañeros con quienes habla, coopera y aprende a convivir.",
+        "Avanzar al propio ritmo no es trabajar aislado. Cada niño tiene un docente que lo conoce y compañeros con quienes habla, coopera y aprende a convivir.",
         "Ahora que la inteligencia artificial puede dar respuestas al instante, esto es más importante que nunca. Escuchar, ponerse de acuerdo, equivocarse delante de los demás y volver a intentarlo solo se aprende con personas.",
         "Por eso Loudo no pone una máquina entre el docente y el niño: le quita trabajo de encima para que tenga más tiempo para estar ahí.",
       ],

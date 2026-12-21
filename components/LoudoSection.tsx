@@ -34,11 +34,11 @@ function Screen({ image, alt, title, className }: { image: string; alt: string; 
 function Fold({ title, teaser, color, children }: { title: string; teaser: string; color: string; children: React.ReactNode }) {
   return (
     <details className={`group ${color}`}>
-      <summary className="cursor-pointer list-none px-6 py-7 transition-colors hover:bg-[#7B5FA3]/5 [&::-webkit-details-marker]:hidden">
+      <summary className="cursor-pointer list-none px-6 py-7 transition-colors hover:bg-white/25 [&::-webkit-details-marker]:hidden">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-5">
           <div>
             <h2 className="text-xl font-bold md:text-2xl">{title}</h2>
-            <p className="mt-2 leading-7 text-[#6B5E72]">{teaser}</p>
+            <p className="mt-2 leading-7 text-[#5C4F63]">{teaser}</p>
           </div>
           <span aria-hidden="true" className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white text-[#7B5FA3] transition-transform group-open:rotate-180">
             <svg viewBox="0 0 20 20" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
@@ -78,36 +78,36 @@ export default function LoudoSection({ lang }: { lang: Lang }) {
 
       {/* ── EL PERQUÈ, PLEGAT ── */}
       <section>
-        <Fold title={l.problem.title} teaser={l.problem.teaser} color="bg-[#E9DFF1]">
-          <p className="max-w-3xl text-lg leading-8 text-[#6B5E72]">{l.problem.lead}</p>
+        <Fold title={l.problem.title} teaser={l.problem.teaser} color="bg-[#FBE3C8]">
+          <p className="max-w-3xl text-lg leading-8 text-[#5C4F63]">{l.problem.lead}</p>
           <ul className="mt-8 grid gap-x-12 gap-y-7 md:grid-cols-2">
             {l.problem.items.map((item) => (
-              <li key={item.title} className="border-t border-[#CDBBDC] pt-5 last:md:col-span-2">
+              <li key={item.title} className="border-t border-[#E8BF92] pt-5 last:md:col-span-2">
                 <h3 className="text-xl font-bold text-[#4B3A59]">{item.title}</h3>
-                <p className="mt-2 max-w-3xl leading-7 text-[#6B5E72]">{item.body}</p>
+                <p className="mt-2 max-w-3xl leading-7 text-[#5C4F63]">{item.body}</p>
               </li>
             ))}
           </ul>
         </Fold>
 
-        <Fold title={l.solution.title} teaser={l.solution.teaser} color="bg-[#F1EAF6]">
-          <p className="max-w-3xl text-lg leading-8 text-[#6B5E72]">{l.solution.lead}</p>
+        <Fold title={l.solution.title} teaser={l.solution.teaser} color="bg-[#E9DFF1]">
+          <p className="max-w-3xl text-lg leading-8 text-[#5C4F63]">{l.solution.lead}</p>
           <ol className="mt-8 grid gap-8 md:grid-cols-3">
             {l.solution.items.map((item, i) => (
               <li key={item.title}>
                 <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#7B5FA3] text-sm font-bold text-white">{i + 1}</span>
                 <h3 className="mt-4 text-xl font-bold text-[#4B3A59]">{item.title}</h3>
-                <p className="mt-2 leading-7 text-[#6B5E72]">{item.body}</p>
+                <p className="mt-2 leading-7 text-[#5C4F63]">{item.body}</p>
               </li>
             ))}
           </ol>
-        </Fold>
-
-        <Fold title={l.together.title} teaser={l.together.teaser} color="bg-[#F8F4FB]">
-          <div className="max-w-3xl space-y-5 text-lg leading-8 text-[#6B5E72]">
-            {l.together.body.map((paragraph) => (
-              <p key={paragraph}>{paragraph}</p>
-            ))}
+          <div className="mt-10 max-w-3xl border-t border-[#CDBBDC] pt-8">
+            <h3 className="text-xl font-bold text-[#4B3A59]">{l.together.title}</h3>
+            <div className="mt-3 space-y-4 leading-7 text-[#5C4F63]">
+              {l.together.body.map((paragraph) => (
+                <p key={paragraph}>{paragraph}</p>
+              ))}
+            </div>
           </div>
         </Fold>
       </section>
