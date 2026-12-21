@@ -194,8 +194,8 @@ const ca = {
       ],
     },
     leo: {
-      title: "Leo va a poc a poc perquè vosaltres no hàgiu de córrer.",
-      body: "Leo és l'assistent del mestre. Converteix un tema del llibre o una idea en una unitat de treball. És només per al mestre: els infants no fan servir IA, i el dissenyem perquè no rebi dades d'alumnes.",
+      title: "Per una vegada, la tortuga va més de pressa que vosaltres.",
+      body: "Leo és l'assistent del mestre, i s'hi mira molt. Converteix un tema del llibre o una idea en una unitat de treball. És només per al mestre: els infants no fan servir IA, i el dissenyem perquè no rebi dades d'alumnes.",
       alt: "Leo, una tortuga mediterrània que somriu mentre camina",
     },
     works: {
@@ -417,8 +417,8 @@ const es: typeof ca = {
       ],
     },
     leo: {
-      title: "Leo va despacio para que vosotros no tengáis que correr.",
-      body: "Leo es el asistente del docente. Convierte un tema del libro o una idea en una unidad de trabajo. Es solo para el docente: los niños no usan IA, y lo diseñamos para que no reciba datos de alumnos.",
+      title: "Por una vez, la tortuga va más rápido que vosotros.",
+      body: "Leo es el asistente del docente, y lo hace todo con mimo. Convierte un tema del libro o una idea en una unidad de trabajo. Es solo para el docente: los niños no usan IA, y lo diseñamos para que no reciba datos de alumnos.",
       alt: "Leo, una tortuga mediterránea que sonríe mientras camina",
     },
     works: {
