@@ -15,8 +15,6 @@ const screens: Record<string, { size: [number, number]; full?: string }> = {
   "familia-projecte": { size: [780, 2120] },
 };
 
-const accents = ["#7B5FA3", "#4E9A61"];
-
 function Screen({ image, alt, title, className }: { image: string; alt: string; title: string; className: string }) {
   const { size: [width, height], full = image } = screens[image];
   return (
@@ -108,10 +106,18 @@ export default function LoudoSection({ lang }: { lang: Lang }) {
 
           <p className="mt-6 text-sm italic text-[#7A6F80]">{l.caption}</p>
 
-          <div className="mt-16 grid gap-10 md:grid-cols-2">
-            {l.does.cards.map((card, i) => (
+          <div className="mt-16 grid items-center gap-10 lg:grid-cols-[2.4fr_1fr]">
+            {/* Leo, l'assistent del mestre */}
+            <div className="grid items-center gap-8 rounded-[2rem] bg-[#FAF7F2] p-8 md:grid-cols-[auto_1fr] md:p-10">
+              <Image src="/loudo/leo.png" alt={l.leo.alt} width={517} height={390} className="mx-auto h-auto w-52 md:w-60" />
+              <div>
+                <h3 className="text-2xl font-bold text-[#4B3A59]">{l.leo.title}</h3>
+                <p className="mt-3 leading-7 text-[#6B5E72]">{l.leo.body}</p>
+              </div>
+            </div>
+            {l.does.cards.map((card) => (
               <div key={card.title}>
-                <span className="block h-1.5 w-12 rounded-full" style={{ backgroundColor: accents[i] }} />
+                <span className="block h-1.5 w-12 rounded-full bg-[#4E9A61]" />
                 <h3 className="mt-5 text-xl font-bold text-[#4B3A59]">{card.title}</h3>
                 <p className="mt-3 leading-7 text-[#6B5E72]">{card.body}</p>
               </div>

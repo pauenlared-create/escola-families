@@ -188,14 +188,15 @@ const ca = {
       ],
       cards: [
         {
-          title: "Leo, l'assistent del mestre",
-          body: "Converteix un tema del llibre o una idea en una unitat de treball. És només per al mestre: els infants no fan servir IA, i el dissenyem perquè no rebi dades d'alumnes.",
-        },
-        {
           title: "Un banc compartit",
           body: "El que prepara un mestre, ho revisen i ho fan servir tots els de l'etapa.",
         },
       ],
+    },
+    leo: {
+      title: "Leo va a poc a poc perquè vosaltres no hàgiu de córrer.",
+      body: "Leo és l'assistent del mestre. Converteix un tema del llibre o una idea en una unitat de treball. És només per al mestre: els infants no fan servir IA, i el dissenyem perquè no rebi dades d'alumnes.",
+      alt: "Leo, una tortuga mediterrània que somriu mentre camina",
     },
     works: {
       title: "Funciona amb el que ja feu",
@@ -410,14 +411,15 @@ const es: typeof ca = {
       ],
       cards: [
         {
-          title: "Leo, el asistente del docente",
-          body: "Convierte un tema del libro o una idea en una unidad de trabajo. Es solo para el docente: los niños no usan IA, y lo diseñamos para que no reciba datos de alumnos.",
-        },
-        {
           title: "Un banco compartido",
           body: "Lo que prepara un docente lo revisan y lo usan todos los de la etapa.",
         },
       ],
+    },
+    leo: {
+      title: "Leo va despacio para que vosotros no tengáis que correr.",
+      body: "Leo es el asistente del docente. Convierte un tema del libro o una idea en una unidad de trabajo. Es solo para el docente: los niños no usan IA, y lo diseñamos para que no reciba datos de alumnos.",
+      alt: "Leo, una tortuga mediterránea que sonríe mientras camina",
     },
     works: {
       title: "Funciona con lo que ya hacéis",
