@@ -122,6 +122,14 @@ export default function LoudoSection({ lang }: { lang: Lang }) {
           <p className="mt-3 max-w-3xl text-lg leading-8 text-[#6B5E72]">{l.does.day.body}</p>
           <Screen image="grup-avui" alt={l.does.day.alt} title={l.enlarge} className="mt-6 rounded-xl" />
 
+          {/* La feina es fa fora de la pantalla: abans d'ensenyar la pantalla de l'infant */}
+          <div className="mt-16 rounded-[2rem] bg-[#FAF7F2] p-8 md:p-10">
+            <h3 className="text-2xl font-bold text-[#4B3A59]">{l.does.hands.title}</h3>
+            {l.does.hands.body.map((paragraph) => (
+              <p key={paragraph} className="mt-3 max-w-3xl text-lg leading-8 text-[#6B5E72]">{paragraph}</p>
+            ))}
+          </div>
+
           <div className="mt-16 grid gap-x-10 gap-y-14 lg:grid-cols-2">
             {l.does.screens.map((screen) => (
               <div key={screen.image} className="flex flex-col">

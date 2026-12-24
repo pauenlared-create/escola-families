@@ -188,6 +188,13 @@ const ca = {
         body: "El mestre veu qui necessita atenció i per què, qui espera el seu vistiplau i quines tutories té avui.",
         alt: "Pantalla «El meu grup avui»: infants que necessiten atenció, feines que esperen el vistiplau i tutories previstes",
       },
+      hands: {
+        title: "Loudo per organitzar-se, les mans per aprendre",
+        body: [
+          "Saber on és cada infant i què li toca demana molta organització, i d'això se n'encarrega Loudo. Aprendre és una altra cosa: muntar una botiga, observar ocells, escriure un conte, fer teatre. Amb les mans, amb els companys i amb el mestre al costat.",
+          "N'hi ha prou amb un parell de tauletes fixes a l'aula, per veure quin pas ve ara i apuntar el que ja s'ha fet.",
+        ],
+      },
       screens: [
         {
           image: "pantalla-infant",
@@ -439,6 +446,13 @@ const es: typeof ca = {
         title: "Empieza el día sabiendo dónde está cada uno",
         body: "El docente ve quién necesita atención y por qué, quién espera su visto bueno y qué tutorías tiene hoy.",
         alt: "Pantalla «Mi grupo hoy»: niños que necesitan atención, trabajos que esperan el visto bueno y tutorías previstas",
+      },
+      hands: {
+        title: "Loudo para organizarse, las manos para aprender",
+        body: [
+          "Saber dónde está cada niño y qué le toca exige mucha organización, y de eso se encarga Loudo. Aprender es otra cosa: montar una tienda, observar pájaros, escribir un cuento, hacer teatro. Con las manos, con los compañeros y con el docente al lado.",
+          "Basta con un par de tabletas fijas en el aula, para ver qué paso viene ahora y apuntar lo que ya se ha hecho.",
+        ],
       },
       screens: [
         {
