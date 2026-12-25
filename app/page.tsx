@@ -37,9 +37,9 @@ export default function Home() {
 
         <div className="grid items-center gap-10 pt-12 md:grid-cols-[1fr_1.15fr] md:gap-12 md:pt-16">
           <div>
-            <p className="mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-[#8B6FA3]">{t.hero.subtitle}</p>
+            <p className="mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-[#8B6FA3]">{h.brand}</p>
             <h1 className="text-4xl font-bold leading-tight tracking-tight md:text-5xl lg:text-6xl">{h.title}</h1>
-            <p className="mt-6 text-lg leading-8 text-[#6B5E72]">{h.lead}</p>
+            <p className="mt-6 text-lg leading-8 text-[#6B5E72]">{h.subtitle}</p>
           </div>
           <div className="relative aspect-[4/3] overflow-hidden rounded-[2rem] shadow-xl">
             <Image
@@ -53,7 +53,20 @@ export default function Home() {
           </div>
         </div>
 
+        <div className="mt-14 grid gap-6 rounded-[2rem] bg-[#F3EEF7] p-7 text-lg leading-8 text-[#4B3A59] md:mt-16 md:grid-cols-2 md:gap-12 md:p-10">
+          <div>
+            <h2 className="text-2xl font-bold text-[#2F2633] md:text-3xl">{h.manifestTitle}</h2>
+            <p className="mt-4 text-xl leading-9">{h.intro}</p>
+          </div>
+          <div className="space-y-5">
+            {h.manifest.map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
+            ))}
+          </div>
+        </div>
+
         <h2 className="mt-16 text-2xl font-bold md:mt-20 md:text-3xl">{h.question}</h2>
+        <p className="mt-3 max-w-3xl text-lg leading-8 text-[#6B5E72]">{h.lead}</p>
 
         <div className="mt-8 grid gap-6 md:grid-cols-3">
           {h.cards.map((card, i) => (

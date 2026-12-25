@@ -12,7 +12,15 @@ export const translations = {
       contacte: "Contacte",
     },
     home: {
-      title: "Escola i família, al costat de cada infant.",
+      brand: "Escola de Famílies",
+      title: "Comptem amb tu",
+      subtitle: "Per a famílies, mestres i escoles que volen construir, amb els infants i joves, una escola que compti amb tothom.",
+      manifestTitle: "Construïm junts l'escola",
+      intro: "Tradicionalment, l'escola ha estat cosa de mestres i alumnes. Nosaltres creiem en una escola de famílies.",
+      manifest: [
+        "Una escola que no treballa d'esquena als adults que estimen cada infant. Que vol conèixer d'on ve, com viu i què l'envolta, i que ho aprofita perquè aprengui millor. Que explica què està fent i com se'l pot ajudar en cada moment.",
+        "Les escoles de famílies són escoles en què les famílies no són espectadores. Són companyes de viatge. I els infants i joves tampoc no s'ho miren des de fora: també hi diuen la seva.",
+      ],
       lead: "Creem programes, eines i espais perquè cada infant sigui conegut, acompanyat i avanci al seu ritme.",
       imgAlt: "Una alumna, la seva família i una mestra conversen al voltant d'una taula de l'aula",
       question: "Per on vols començar?",
@@ -24,7 +32,6 @@ export const translations = {
       more: "Coneix el projecte",
     },
     hero: {
-      subtitle: "Comprendre per connectar",
       h1: "El benestar d'un infant es construeix entre tots.",
       h2: "A casa, a l'escola i en la relació entre totes dues.",
       body: "Escola de Famílies crea programes, eines i espais perquè infants, famílies i escoles es coneguin, es parlin i caminin junts.",
@@ -329,7 +336,15 @@ export const translations = {
       contacte: "Contacto",
     },
     home: {
-      title: "Escuela y familia, al lado de cada niño.",
+      brand: "Escola de Famílies",
+      title: "Contamos contigo",
+      subtitle: "Para familias, docentes y escuelas que quieren construir, con los niños y jóvenes, una escuela que cuente con todos.",
+      manifestTitle: "Construimos juntos la escuela",
+      intro: "Tradicionalmente, la escuela ha sido cosa de maestros y alumnos. Nosotros creemos en una escuela de familias.",
+      manifest: [
+        "Una escuela que no trabaja de espaldas a los adultos que quieren a cada niño. Que quiere conocer de dónde viene, cómo vive y qué le rodea, y que lo aprovecha para que aprenda mejor. Que explica qué está haciendo y cómo se le puede ayudar en cada momento.",
+        "Las escuelas de familias son escuelas en las que las familias no son espectadoras. Son compañeras de viaje. Y los niños y jóvenes tampoco lo miran desde fuera: también dan su opinión.",
+      ],
       lead: "Creamos programas, herramientas y espacios para que cada niño sea conocido, acompañado y avance a su ritmo.",
       imgAlt: "Una alumna, su familia y una maestra conversan alrededor de una mesa del aula",
       question: "¿Por dónde quieres empezar?",
@@ -341,7 +356,6 @@ export const translations = {
       more: "Conoce el proyecto",
     },
     hero: {
-      subtitle: "Comprender para conectar",
       h1: "El bienestar de un niño se construye entre todos.",
       h2: "En casa, en la escuela y en la relación entre ambas.",
       body: "Escola de Famílies crea programas, herramientas y espacios para que niños, familias y escuelas se conozcan, se hablen y caminen juntos.",

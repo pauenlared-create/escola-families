@@ -17,11 +17,11 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   // Adreça base per a les imatges que es veuen en compartir un enllaç.
   metadataBase: new URL("https://www.escoladefamilies.cat"),
-  title: "Escola de Famílies — Comprendre per connectar",
+  title: "Escola de Famílies — Comptem amb tu",
   description:
     "Escola de Famílies crea programes, eines i espais perquè infants, famílies i escoles es coneguin, es parlin i caminin junts. Descobreix Families+1, el llibre Famílies que canvien escoles i els nostres recursos.",
   openGraph: {
-    title: "Escola de Famílies — Comprendre per connectar",
+    title: "Escola de Famílies — Comptem amb tu",
     description:
       "Programes, eines i espais perquè infants, famílies i escoles caminin junts.",
     images: ["/escola-familia-alumna.jpg"],

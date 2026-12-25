@@ -32,7 +32,7 @@ export default function SiteHeader({
       <div className="flex items-center gap-3">
         <Link href="/">
           <Image
-            src="/logo-escola-families.png"
+            src="/logo-escola-families-nou.png"
             alt="Escola de Famílies"
             width={200}
             height={64}
