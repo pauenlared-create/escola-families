@@ -111,7 +111,7 @@ export default function AudiencePage({ audience }: { audience: "mestres" | "esco
             <div className="mx-auto max-w-6xl">
               <h2 className="text-3xl font-bold md:text-4xl">{mestres.moreTitle}</h2>
               <div className="mt-10">
-                <MoreCards cards={mestres.more} />
+                <MoreCards cards={mestres.more} columns={2} />
               </div>
             </div>
           </section>
