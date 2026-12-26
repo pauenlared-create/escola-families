@@ -98,7 +98,7 @@ export default function AudiencePage({ audience }: { audience: "mestres" | "esco
                   src="/loudo/grup-avui.png"
                   alt={loudo.does.day.alt}
                   width={1800}
-                  height={1062}
+                  height={1352}
                   sizes="(min-width: 768px) 550px, 100vw"
                   className="h-auto w-full rounded-xl border border-[#E4E7EC] shadow-lg"
                 />

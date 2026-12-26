@@ -4,15 +4,15 @@ import { audiences } from "@/lib/audiences";
 import type { Lang } from "@/lib/translations";
 
 // Pantalles del prototip (public/loudo). Es mostra un retall; «full» és el fitxer que s'obre en clicar.
-// «projecte-passos» no en té: la pantalla sencera encara té textos encavalcats a l'apartat 4.
+// Captures de l'app (repositori loudo) amb les dades de prova, del 26 de desembre de 2026.
 const screens: Record<string, { size: [number, number]; full?: string }> = {
-  "grup-avui": { size: [1800, 1062], full: "grup-avui-sencera" },
-  "pantalla-infant": { size: [1600, 1112] },
-  "fitxa-alumne": { size: [1600, 1175], full: "fitxa-alumne-sencera" },
-  "projecte-passos": { size: [1800, 1081] },
-  tancament: { size: [1600, 953], full: "tancament-sencera" },
-  "familia-inici": { size: [390, 1320] },
-  "familia-projecte": { size: [780, 2120] },
+  "grup-avui": { size: [1800, 1352], full: "grup-avui-sencera" },
+  "pantalla-infant": { size: [1800, 1632] },
+  "fitxa-alumne": { size: [1600, 1435], full: "fitxa-alumne-sencera" },
+  "projecte-passos": { size: [1600, 1546], full: "projecte-passos-sencera" },
+  tancament: { size: [1600, 1623], full: "tancament-sencera" },
+  "familia-inici": { size: [780, 2158] },
+  "familia-projecte": { size: [780, 2294] },
 };
 
 function Screen({ image, alt, title, className }: { image: string; alt: string; title: string; className: string }) {
