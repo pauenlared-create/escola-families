@@ -132,8 +132,8 @@ const ca = {
     },
     cta3: "Recursos per al centre",
     book: {
-      title: "Un llibre per compartir la mirada amb les famílies",
-      body: "Un canvi a l'escola s'aguanta millor si les famílies l'entenen. «Famílies que canvien escoles» explica com podria ser una escola que conegui i acompanyi cada infant, i pot ser un bon punt de partida per parlar-ne junts.",
+      title: "No teniu clar si compartiu aquesta mirada?",
+      body: "Us recomanem que llegiu «Famílies que canvien escoles», de Pau Campderrós, fundador d'Escola de Famílies. És un llibre adreçat a les famílies, escrit amb un to proper i senzill. Explica per què hem de canviar la mirada i dona pistes de com es podria organitzar una escola que respecti els diferents ritmes.",
       cta: "Coneix el llibre",
       coverAlt: "Coberta del llibre «Famílies que canvien escoles»",
     },
@@ -425,8 +425,8 @@ const es: typeof ca = {
     },
     cta3: "Recursos para el centro",
     book: {
-      title: "Un libro para compartir la mirada con las familias",
-      body: "Un cambio en la escuela se sostiene mejor si las familias lo entienden. «Familias que cambian escuelas» explica cómo podría ser una escuela que conozca y acompañe a cada niño, y puede ser un buen punto de partida para hablarlo juntos.",
+      title: "¿No tenéis claro si compartís esta mirada?",
+      body: "Os recomendamos que leáis «Familias que cambian escuelas», de Pau Campderrós, fundador de Escola de Famílies. Es un libro dirigido a las familias, escrito con un tono cercano y sencillo. Explica por qué tenemos que cambiar la mirada y da pistas de cómo se podría organizar una escuela que respete los diferentes ritmos.",
       cta: "Conoce el libro",
       coverAlt: "Cubierta del libro «Familias que cambian escuelas»",
     },
