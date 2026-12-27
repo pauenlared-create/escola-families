@@ -57,29 +57,45 @@ export default function AudiencePage({ audience }: { audience: "mestres" | "esco
         </div>
       </section>
 
-      {/* Escoles: primer l'acompanyament, i Loudo com a eina per sostenir-lo */}
+      {/* Escoles: la mirada, les quatre claus per fer-la realitat i Loudo com a eina per sostenir-ho */}
       {afa && (
         <section id="acompanyament" className="scroll-mt-8 bg-white px-6 py-20">
           <div className="mx-auto max-w-6xl">
             <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-[#8B6FA3]">{afa.support.eyebrow}</p>
-            <h2 className="text-3xl font-bold md:text-4xl">{afa.support.title}</h2>
-            <p className="mt-6 max-w-3xl text-lg leading-8 text-[#6B5E72]">{afa.support.lead}</p>
-            <ol className="mt-10 grid gap-x-12 gap-y-8 md:grid-cols-2">
-              {afa.support.steps.map((step, i) => (
-                <li key={step.title} className="flex gap-5">
+            <h2 className="max-w-3xl text-3xl font-bold md:text-4xl">{afa.support.title}</h2>
+            <ul className="mt-10 grid gap-8 md:grid-cols-3">
+              {afa.support.view.map((item) => (
+                <li key={item.title} className="border-t-2 border-[#D5C9E0] pt-5">
+                  <h3 className="text-xl font-bold text-[#4B3A59]">{item.title}</h3>
+                  <p className="mt-2 leading-7 text-[#6B5E72]">{item.body}</p>
+                </li>
+              ))}
+            </ul>
+
+            <div className="mt-14 rounded-[2rem] bg-[#7B5FA3] p-7 text-white md:p-10">
+              <h2 className="max-w-3xl text-2xl font-bold md:text-3xl">{afa.support.askTitle}</h2>
+              <p className="mt-4 max-w-3xl text-lg leading-8 text-white/90">{afa.support.askBody}</p>
+              <Link href="/projecte#contacte" className={`mt-7 inline-block ${secondary}`}>
+                {afa.support.cta}
+              </Link>
+            </div>
+
+            <h2 className="mt-16 text-3xl font-bold md:text-4xl">{afa.support.keysTitle}</h2>
+            <p className="mt-6 max-w-3xl text-lg leading-8 text-[#6B5E72]">{afa.support.keysLead}</p>
+            <ol className="mt-10 grid gap-x-12 gap-y-10 md:grid-cols-2">
+              {afa.support.keys.map((key, i) => (
+                <li key={key.title} className="flex gap-5">
                   <span aria-hidden="true" className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#7B5FA3] font-bold text-white">
                     {i + 1}
                   </span>
                   <div>
-                    <h3 className="text-xl font-bold text-[#4B3A59]">{step.title}</h3>
-                    <p className="mt-2 leading-7 text-[#6B5E72]">{step.body}</p>
+                    <h3 className="text-xl font-bold text-[#4B3A59]">{key.title}</h3>
+                    <p className="mt-1 font-semibold text-[#7B5FA3]">{key.question}</p>
+                    <p className="mt-2 leading-7 text-[#6B5E72]">{key.body}</p>
                   </div>
                 </li>
               ))}
             </ol>
-            <Link href="/projecte#contacte" className={`mt-10 inline-block ${primary}`}>
-              {afa.support.cta}
-            </Link>
 
             <div id="loudo" className="mt-16 grid scroll-mt-8 items-center gap-10 rounded-[2rem] bg-[#F3EEF7] p-7 md:grid-cols-2 md:gap-12 md:p-10">
               <div>
