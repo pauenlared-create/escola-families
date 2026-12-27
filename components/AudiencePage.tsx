@@ -63,6 +63,7 @@ export default function AudiencePage({ audience }: { audience: "mestres" | "esco
           <div className="mx-auto max-w-6xl">
             <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-[#8B6FA3]">{afa.support.eyebrow}</p>
             <h2 className="max-w-3xl text-3xl font-bold md:text-4xl">{afa.support.title}</h2>
+            <p className="mt-6 max-w-3xl text-lg leading-8 text-[#6B5E72]">{afa.support.lead}</p>
             <ul className="mt-10 grid gap-8 md:grid-cols-3">
               {afa.support.view.map((item) => (
                 <li key={item.title} className="border-t-2 border-[#D5C9E0] pt-5">

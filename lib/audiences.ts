@@ -103,10 +103,11 @@ const ca = {
     support: {
       eyebrow: "La mirada",
       title: "Tot comença per com mirem cada alumne",
+      lead: "Abans de canviar horaris, espais o materials, el claustre ha de compartir una manera de mirar. Sense aquest acord, la resta no s'aguanta.",
       view: [
-        { title: "La diversitat és la norma", body: "No hi ha un alumne mitjà i uns quants de diferents. Cada infant és en un punt diferent." },
+        { title: "La diversitat és la norma", body: "Cada infant és en un punt diferent. I la diversitat només es pot atendre si a l'aula els alumnes poden fer coses diferents, a ritmes diferents." },
         { title: "L'èxit és el progrés de cadascú", body: "No es tracta d'arribar tots alhora al nivell del curs, sinó que cada alumne avanci des d'on és." },
-        { title: "L'error forma part del camí", body: "Equivocar-se i tornar-ho a provar no és fallar. És aprendre." },
+        { title: "Els infants són al centre", body: "Posar-los al centre demana autonomia, presa de decisions i responsabilitat. I l'escola s'ha d'organitzar per fomentar-ho." },
       ],
       askTitle: "Compartiu aquesta mirada, però no sabeu per on començar?",
       askBody: "Us ajudem a fer-la realitat. Estem preparant l'acompanyament i busquem les primeres escoles per construir-lo amb elles.",
@@ -389,10 +390,11 @@ const es: typeof ca = {
     support: {
       eyebrow: "La mirada",
       title: "Todo empieza por cómo miramos a cada alumno",
+      lead: "Antes de cambiar horarios, espacios o materiales, el claustro tiene que compartir una manera de mirar. Sin ese acuerdo, lo demás no se sostiene.",
       view: [
-        { title: "La diversidad es la norma", body: "No hay un alumno medio y unos cuantos diferentes. Cada niño está en un punto distinto." },
+        { title: "La diversidad es la norma", body: "Cada niño está en un punto distinto. Y la diversidad solo se puede atender si en el aula los alumnos pueden hacer cosas diferentes, a ritmos diferentes." },
         { title: "El éxito es el progreso de cada uno", body: "No se trata de llegar todos a la vez al nivel del curso, sino de que cada alumno avance desde donde está." },
-        { title: "El error forma parte del camino", body: "Equivocarse y volver a intentarlo no es fallar. Es aprender." },
+        { title: "Los niños están en el centro", body: "Ponerlos en el centro pide autonomía, toma de decisiones y responsabilidad. Y la escuela tiene que organizarse para fomentarlo." },
       ],
       askTitle: "¿Compartís esta mirada, pero no sabéis por dónde empezar?",
       askBody: "Os ayudamos a hacerla realidad. Estamos preparando el acompañamiento y buscamos las primeras escuelas para construirlo con ellas.",
