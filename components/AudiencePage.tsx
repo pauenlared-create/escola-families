@@ -35,14 +35,20 @@ export default function AudiencePage({ audience }: { audience: "mestres" | "esco
             <h1 className="text-4xl font-bold leading-tight tracking-tight md:text-5xl">{a.title}</h1>
             <p className="mt-6 text-lg leading-8 text-[#6B5E72]">{a.lead}</p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              {afa && (
-                <a href="#afas" className={primary}>
-                  {afa.cta3}
-                </a>
+              {afa ? (
+                <>
+                  <a href="#acompanyament" className={primary}>
+                    {afa.cta1}
+                  </a>
+                  <a href="#afas" className={secondary}>
+                    {afa.cta3}
+                  </a>
+                </>
+              ) : (
+                <Link href="/loudo" className={primary}>
+                  {a.cta1}
+                </Link>
               )}
-              <Link href="/loudo" className={afa ? secondary : primary}>
-                {a.cta1}
-              </Link>
             </div>
           </div>
           <div className="relative aspect-[4/3] overflow-hidden rounded-[2rem] shadow-xl">
@@ -51,6 +57,60 @@ export default function AudiencePage({ audience }: { audience: "mestres" | "esco
         </div>
       </section>
 
+      {/* Escoles: primer l'acompanyament, i Loudo com a eina per sostenir-lo */}
+      {afa && (
+        <section id="acompanyament" className="scroll-mt-8 bg-white px-6 py-20">
+          <div className="mx-auto max-w-6xl">
+            <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-[#8B6FA3]">{afa.support.eyebrow}</p>
+            <h2 className="text-3xl font-bold md:text-4xl">{afa.support.title}</h2>
+            <p className="mt-6 max-w-3xl text-lg leading-8 text-[#6B5E72]">{afa.support.lead}</p>
+            <ol className="mt-10 grid gap-x-12 gap-y-8 md:grid-cols-2">
+              {afa.support.steps.map((step, i) => (
+                <li key={step.title} className="flex gap-5">
+                  <span aria-hidden="true" className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#7B5FA3] font-bold text-white">
+                    {i + 1}
+                  </span>
+                  <div>
+                    <h3 className="text-xl font-bold text-[#4B3A59]">{step.title}</h3>
+                    <p className="mt-2 leading-7 text-[#6B5E72]">{step.body}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+            <Link href="/projecte#contacte" className={`mt-10 inline-block ${primary}`}>
+              {afa.support.cta}
+            </Link>
+
+            <div id="loudo" className="mt-16 grid scroll-mt-8 items-center gap-10 rounded-[2rem] bg-[#F3EEF7] p-7 md:grid-cols-2 md:gap-12 md:p-10">
+              <div>
+                <div className="flex flex-wrap items-center gap-3">
+                  <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#7B5FA3]">{afa.support.tool.eyebrow}</p>
+                  <span className="rounded-full bg-[#FDF1E2] px-3 py-1 text-xs font-semibold text-[#8A5212]">{loudo.badge}</span>
+                </div>
+                <h3 className="mt-4 text-2xl font-bold md:text-3xl">{afa.support.tool.title}</h3>
+                {afa.support.tool.body.map((paragraph) => (
+                  <p key={paragraph} className="mt-4 leading-7 text-[#5C4F63]">{paragraph}</p>
+                ))}
+                <Link href="/loudo" className={`mt-7 inline-block ${secondary}`}>
+                  {afa.support.tool.cta}
+                </Link>
+              </div>
+              <figure>
+                <Image
+                  src="/loudo/grup-avui.png"
+                  alt={loudo.does.day.alt}
+                  width={1800}
+                  height={1352}
+                  sizes="(min-width: 768px) 520px, 100vw"
+                  className="h-auto w-full rounded-xl border border-[#E4E7EC] shadow-lg"
+                />
+                <figcaption className="mt-3 text-center text-sm italic text-[#7A6F80]">{loudo.caption}</figcaption>
+              </figure>
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* Escoles i AFAs: tots els recursos junts */}
       {afa && (
         <section id="afas" className="scroll-mt-8 bg-[#EEF6F0] px-6 py-20">
@@ -58,7 +118,7 @@ export default function AudiencePage({ audience }: { audience: "mestres" | "esco
             <h2 className="text-3xl font-bold md:text-4xl">{afa.afaTitle}</h2>
             <p className="mt-6 max-w-3xl text-lg leading-8 text-[#4B5E50]">{afa.afaLead}</p>
             <div className="mt-10">
-              <MoreCards cards={afa.afa} />
+              <MoreCards cards={afa.afa} columns={2} />
             </div>
             <div className="mt-10 flex flex-col items-start gap-5 sm:flex-row sm:items-center">
               <Link

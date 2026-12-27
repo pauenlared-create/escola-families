@@ -27,7 +27,7 @@ export const translations = {
       cards: [
         { title: "Famílies", body: "Comprendre els fills i filles, i entendre l'escola.", resources: "Families+1 · Llibre · Recursos", href: "/families", image: "/hero-familia-sofa.jpg", alt: "Mare i filla conversant en un sofà" },
         { title: "Mestres", body: "Acompanyar cada alumne al seu ritme.", resources: "Loudo · Escoles que inspiren", href: "/mestres", image: "/mestre-alumna.jpg", alt: "Un mestre escolta una alumna que li explica els seus dibuixos d'ocells" },
-        { title: "Escoles i AFAs", body: "Acostar les famílies i atendre cada infant.", resources: "Families+1 · Xerrades · Loudo", href: "/escoles", image: "/families-biblioteca.jpg", alt: "Mares, pares i una mestra conversen a la biblioteca de l'escola" },
+        { title: "Escoles i AFAs", body: "Acostar les famílies i atendre cada infant.", resources: "Acompanyament · Families+1 · Loudo", href: "/escoles", image: "/families-biblioteca.jpg", alt: "Mares, pares i una mestra conversen a la biblioteca de l'escola" },
       ],
       more: "Coneix el projecte",
     },
@@ -359,7 +359,7 @@ export const translations = {
       cards: [
         { title: "Familias", body: "Comprender a los hijos e hijas, y entender la escuela.", resources: "Families+1 · Libro · Recursos", href: "/families", image: "/hero-familia-sofa.jpg", alt: "Madre e hija conversando en un sofá" },
         { title: "Docentes", body: "Acompañar a cada alumno a su ritmo.", resources: "Loudo · Escuelas que inspiran", href: "/mestres", image: "/mestre-alumna.jpg", alt: "Un maestro escucha a una alumna que le explica sus dibujos de pájaros" },
-        { title: "Escuelas y AFAs", body: "Acercar a las familias y atender a cada niño.", resources: "Families+1 · Charlas · Loudo", href: "/escoles", image: "/families-biblioteca.jpg", alt: "Madres, padres y una maestra conversan en la biblioteca de la escuela" },
+        { title: "Escuelas y AFAs", body: "Acercar a las familias y atender a cada niño.", resources: "Acompañamiento · Families+1 · Loudo", href: "/escoles", image: "/families-biblioteca.jpg", alt: "Madres, padres y una maestra conversan en la biblioteca de la escuela" },
       ],
       more: "Conoce el proyecto",
     },
