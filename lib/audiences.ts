@@ -107,7 +107,7 @@ const ca = {
       view: [
         { title: "La diversitat és la norma", body: "Cada infant és en un punt diferent. I la diversitat només es pot atendre si a l'aula els alumnes poden fer coses diferents, a ritmes diferents." },
         { title: "L'èxit és el progrés de cadascú", body: "No es tracta d'arribar tots alhora al nivell del curs, sinó que cada alumne avanci des d'on és." },
-        { title: "Els infants són al centre", body: "Posar-los al centre demana autonomia, presa de decisions i responsabilitat. I l'escola s'ha d'organitzar per fomentar-ho." },
+        { title: "Aprendre no és només acumular informació", body: "També és guanyar autonomia, prendre decisions i fer-se'n responsable. I l'escola s'ha d'organitzar per fomentar-ho." },
       ],
       askTitle: "Compartiu aquesta mirada, però no sabeu per on començar?",
       askBody: "Us ajudem a fer-la realitat. Estem preparant l'acompanyament i busquem les primeres escoles per construir-lo amb elles.",
@@ -394,7 +394,7 @@ const es: typeof ca = {
       view: [
         { title: "La diversidad es la norma", body: "Cada niño está en un punto distinto. Y la diversidad solo se puede atender si en el aula los alumnos pueden hacer cosas diferentes, a ritmos diferentes." },
         { title: "El éxito es el progreso de cada uno", body: "No se trata de llegar todos a la vez al nivel del curso, sino de que cada alumno avance desde donde está." },
-        { title: "Los niños están en el centro", body: "Ponerlos en el centro pide autonomía, toma de decisiones y responsabilidad. Y la escuela tiene que organizarse para fomentarlo." },
+        { title: "Aprender no es solo acumular información", body: "También es ganar autonomía, tomar decisiones y hacerse responsable de ellas. Y la escuela tiene que organizarse para fomentarlo." },
       ],
       askTitle: "¿Compartís esta mirada, pero no sabéis por dónde empezar?",
       askBody: "Os ayudamos a hacerla realidad. Estamos preparando el acompañamiento y buscamos las primeras escuelas para construirlo con ellas.",
