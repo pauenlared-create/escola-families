@@ -128,6 +128,27 @@ export default function AudiencePage({ audience }: { audience: "mestres" | "esco
         </section>
       )}
 
+      {/* El llibre, abans dels recursos */}
+      {afa && (
+        <section className="px-6 py-16">
+          <div className="mx-auto grid max-w-4xl items-center gap-8 md:grid-cols-[auto_1fr] md:gap-12">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={lang === "es" ? "/llibre-coberta-es.jpg" : "/llibre-coberta-ca.jpg"}
+              alt={afa.book.coverAlt}
+              className="w-32 rounded-md shadow-xl"
+            />
+            <div>
+              <h2 className="text-2xl font-bold">{afa.book.title}</h2>
+              <p className="mt-3 leading-7 text-[#6B5E72]">{afa.book.body}</p>
+              <Link href="/llibre" className="mt-4 inline-block font-semibold text-[#7B5FA3] underline underline-offset-4 hover:text-[#6A4E8F]">
+                {afa.book.cta}
+              </Link>
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* Escoles i AFAs: tots els recursos junts */}
       {afa && (
         <section id="afas" className="scroll-mt-8 bg-[#EEF6F0] px-6 py-20">
