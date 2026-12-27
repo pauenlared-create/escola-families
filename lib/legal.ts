@@ -15,10 +15,9 @@ export const OWNER = {
   email: "hola@escoladefamilies.cat",
 };
 
-// El NIF solo sale en el aviso legal, que es donde lo pide el art. 10 de la LSSI.
-// Ese artículo también pide una dirección: el titular ha decidido no publicarla.
-const NIF = "38860071F";
-const UPDATED = { ca: "12 de desembre de 2026", es: "12 de diciembre de 2026" };
+// El art. 10 de la LSSI pide NIF y dirección en el aviso legal: el titular ha decidido
+// no publicar ninguno de los dos. No añadirlos aquí (el repositorio es público).
+const UPDATED = { ca: "27 de desembre de 2026", es: "27 de diciembre de 2026" };
 
 const MAIL = `[${OWNER.email}](mailto:${OWNER.email})`;
 
@@ -38,7 +37,6 @@ const ca: Record<LegalDocId, LegalDoc> = {
           {
             list: [
               `Titular: ${OWNER.name}`,
-              `NIF: ${NIF}`,
               `Correu electrònic: ${MAIL}`,
               "Web: www.escoladefamilies.cat",
             ],
@@ -279,7 +277,6 @@ const es: Record<LegalDocId, LegalDoc> = {
           {
             list: [
               `Titular: ${OWNER.name}`,
-              `NIF: ${NIF}`,
               `Correo electrónico: ${MAIL}`,
               "Web: www.escoladefamilies.cat",
             ],
