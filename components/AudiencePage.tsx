@@ -156,7 +156,7 @@ export default function AudiencePage({ audience }: { audience: "mestres" | "esco
             <h2 className="text-3xl font-bold md:text-4xl">{afa.afaTitle}</h2>
             <p className="mt-6 max-w-3xl text-lg leading-8 text-[#4B5E50]">{afa.afaLead}</p>
             <div className="mt-10">
-              <MoreCards cards={afa.afa} columns={2} />
+              <MoreCards cards={afa.afa} />
             </div>
             <div className="mt-10 flex flex-col items-start gap-5 sm:flex-row sm:items-center">
               <Link
@@ -209,7 +209,7 @@ export default function AudiencePage({ audience }: { audience: "mestres" | "esco
             <div className="mx-auto max-w-6xl">
               <h2 className="text-3xl font-bold md:text-4xl">{mestres.moreTitle}</h2>
               <div className="mt-10">
-                <MoreCards cards={mestres.more} columns={2} />
+                <MoreCards cards={mestres.more} />
               </div>
             </div>
           </section>

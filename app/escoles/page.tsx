@@ -4,7 +4,7 @@ import AudiencePage from "@/components/AudiencePage";
 export const metadata: Metadata = {
   title: "Per a escoles i AFAs — Escola de Famílies",
   description:
-    "Per a escoles que volen que cada infant avanci al seu ritme: cinc claus, un acompanyament en preparació i Loudo com a eina. I per a AFAs: Families+1, xerrades i recursos.",
+    "Per a escoles que volen que cada infant avanci al seu ritme: cinc claus, un acompanyament en preparació i Loudo com a eina. I per a AFAs: Families+1, tallers i recursos.",
   openGraph: {
     title: "Per a escoles i AFAs — Escola de Famílies",
     description: "Cinc claus per a una escola que conegui cada infant i compti amb les famílies.",

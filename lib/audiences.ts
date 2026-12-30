@@ -77,11 +77,6 @@ const ca = {
         cta: "Veure el recurs",
       },
       {
-        title: "Mestres que canvien escoles",
-        status: "En preparació",
-        body: "Un nou llibre i un programa per passar de les idees a l'acció: com organitzar l'aula i l'escola perquè cada infant avanci al seu ritme.",
-      },
-      {
         title: "Escoles que inspiren",
         body: "Experiències reals d'escoles ordinàries, amb els mateixos recursos que les altres, que s'han organitzat d'una altra manera.",
         href: "/experiencies",
@@ -148,8 +143,8 @@ const ca = {
         cta: "Coneix el programa",
       },
       {
-        title: "Una xerrada amb les famílies",
-        body: "A partir del llibre «Famílies que canvien escoles»: com funciona l'escola per dins i què poden fer les famílies, juntes, perquè tingui en compte cada infant.",
+        title: "Preparem les famílies",
+        body: "Tallers amb les famílies perquè entenguin les mancances del sistema actual i coneguin els punts forts de l'aprenentatge individualitzat com a alternativa pedagògica. Com a referència, el llibre «Famílies que canvien escoles».",
         href: "/llibre",
         cta: "Coneix el llibre",
       },
@@ -158,11 +153,6 @@ const ca = {
         body: "El contracte del primer mòbil, una plantilla d'acord familiar i preguntes per a les famílies i per a la tutoria individual. Lliures i sense registre.",
         href: "/recursos",
         cta: "Veure els recursos",
-      },
-      {
-        title: "Mestres que canvien escoles",
-        status: "En preparació",
-        body: "Un nou llibre per passar de les idees a l'acció, pensat per a claustres i equips directius.",
       },
     ] as MoreCard[],
     afaClosing: "Expliqueu-nos com és la vostra escola i què us preocupa, i ho pensem junts.",
@@ -370,11 +360,6 @@ const es: typeof ca = {
         cta: "Ver el recurso",
       },
       {
-        title: "Maestros que cambian escuelas",
-        status: "En preparación",
-        body: "Un nuevo libro y un programa para pasar de las ideas a la acción: cómo organizar el aula y la escuela para que cada niño avance a su ritmo.",
-      },
-      {
         title: "Escuelas que inspiran",
         body: "Experiencias reales de escuelas ordinarias, con los mismos recursos que las demás, que se han organizado de otra manera.",
         href: "/experiencies",
@@ -441,8 +426,8 @@ const es: typeof ca = {
         cta: "Conoce el programa",
       },
       {
-        title: "Una charla con las familias",
-        body: "A partir del libro «Familias que cambian escuelas»: cómo funciona la escuela por dentro y qué pueden hacer las familias, juntas, para que tenga en cuenta a cada niño.",
+        title: "Preparamos a las familias",
+        body: "Talleres con las familias para que entiendan las carencias del sistema actual y conozcan los puntos fuertes del aprendizaje individualizado como alternativa pedagógica. Como referencia, el libro «Familias que cambian escuelas».",
         href: "/llibre",
         cta: "Conoce el libro",
       },
@@ -451,11 +436,6 @@ const es: typeof ca = {
         body: "El contrato del primer móvil, una plantilla de acuerdo familiar y preguntas para las familias y para la tutoría individual. Libres y sin registro.",
         href: "/recursos",
         cta: "Ver los recursos",
-      },
-      {
-        title: "Maestros que cambian escuelas",
-        status: "En preparación",
-        body: "Un nuevo libro para pasar de las ideas a la acción, pensado para claustros y equipos directivos.",
       },
     ],
     afaClosing: "Contadnos cómo es vuestra escuela y qué os preocupa, y lo pensamos juntos.",

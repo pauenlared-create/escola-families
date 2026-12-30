@@ -60,7 +60,7 @@ export const translations = {
         {
           title: "Enfortim els vincles de la comunitat educativa",
           body: "Creem espais on famílies, escola i infants es troben, s'escolten i construeixen acords junts. Perquè l'infant no només rep l'educació: el que fa, diu i sent també transforma els adults.",
-          tools: "Families+1 · Xerrades amb les famílies · Loudo, en desenvolupament",
+          tools: "Families+1 · Tallers amb les famílies · Loudo, en desenvolupament",
           href: "/escoles#afas",
           cta: "Espai per a escoles i AFAs",
         },
@@ -81,14 +81,14 @@ export const translations = {
         {
           when: "Demà",
           status: "En preparació",
-          title: "Mestres que canvien escoles",
-          body: "Un nou llibre i un programa per passar de les idees a l'acció: com organitzar l'escola perquè cada infant avanci al seu ritme.",
+          title: "Preparem l'escola per al canvi",
+          body: "Acompanyem l'equip a compartir la mirada, organitzar-se d'una altra manera i sumar-hi les famílies. Pas a pas, partint del que l'escola ja fa.",
         },
         {
-          when: "Futur",
+          when: "Curs 2027-28",
           status: "En desenvolupament",
           title: "Loudo",
-          body: "Una eina perquè mestres i escoles segueixin el camí de cada alumne, i perquè les famílies l'acompanyin des de casa.",
+          body: "Amb l'escola preparada, cada alumne pot començar a treballar al seu ritme. Loudo ajuda els mestres a saber on és cadascú i què necessita.",
         },
       ],
       closing: "Ets mestre o formes part d'un equip directiu i vols formar-ne part?",
@@ -186,8 +186,8 @@ export const translations = {
     projecte: {
       label: "Sobre el projecte",
       title: "Per què neix Escola de Famílies?",
-      p1: "El benestar d'un infant es construeix a casa, a l'escola i, sobretot, en la relació entre totes dues. Però avui tothom viu amb presses i sota pressió, i sovint famílies i escola només es parlen quan hi ha un problema.",
-      p2: "Com a docents, ho veiem cada dia: ni les famílies ni l'escola no han d'afrontar soles els reptes dels infants. No volem donar receptes. Volem crear espais on tothom es conegui, s'escolti i treballi junt.",
+      p1: "El benestar d'un infant es construeix a casa, a l'escola i, també, en la relació entre totes dues. Però avui tothom viu amb presses i sota pressió, i sovint famílies i escola només es parlen quan hi ha un problema.",
+      p2: "Com a docents, ho veiem cada dia: ni les famílies ni l'escola no han d'afrontar soles els reptes dels infants. Creem espais on tothom es conegui, s'escolti i treballi junt.",
     },
     contacte: {
       title: "Parlem?",
@@ -392,7 +392,7 @@ export const translations = {
         {
           title: "Fortalecemos los vínculos de la comunidad educativa",
           body: "Creamos espacios donde familias, escuela y niños se encuentran, se escuchan y construyen acuerdos juntos. Porque el niño no solo recibe la educación: lo que hace, dice y siente también transforma a los adultos.",
-          tools: "Families+1 · Charlas con las familias · Loudo, en desarrollo",
+          tools: "Families+1 · Talleres con las familias · Loudo, en desarrollo",
           href: "/escoles#afas",
           cta: "Espacio para escuelas y AFAs",
         },
@@ -413,14 +413,14 @@ export const translations = {
         {
           when: "Mañana",
           status: "En preparación",
-          title: "Maestros que cambian escuelas",
-          body: "Un nuevo libro y un programa para pasar de las ideas a la acción: cómo organizar la escuela para que cada niño avance a su ritmo.",
+          title: "Preparamos la escuela para el cambio",
+          body: "Acompañamos al equipo a compartir la mirada, organizarse de otra manera y sumar a las familias. Paso a paso, partiendo de lo que la escuela ya hace.",
         },
         {
-          when: "Futuro",
+          when: "Curso 2027-28",
           status: "En desarrollo",
           title: "Loudo",
-          body: "Una herramienta para que docentes y escuelas sigan el camino de cada alumno, y para que las familias lo acompañen desde casa.",
+          body: "Con la escuela preparada, cada alumno puede empezar a trabajar a su ritmo. Loudo ayuda a los docentes a saber dónde está cada uno y qué necesita.",
         },
       ],
       closing: "¿Eres docente o formas parte de un equipo directivo y quieres formar parte de ello?",
@@ -518,8 +518,8 @@ export const translations = {
     projecte: {
       label: "Sobre el proyecto",
       title: "¿Por qué nace Escola de Famílies?",
-      p1: "El bienestar de un niño se construye en casa, en la escuela y, sobre todo, en la relación entre ambas. Pero hoy todo el mundo vive con prisas y bajo presión, y a menudo familias y escuela solo se hablan cuando hay un problema.",
-      p2: "Como docentes, lo vemos cada día: ni las familias ni la escuela deben afrontar solas los retos de los niños. No queremos dar recetas. Queremos crear espacios donde todos se conozcan, se escuchen y trabajen juntos.",
+      p1: "El bienestar de un niño se construye en casa, en la escuela y, también, en la relación entre ambas. Pero hoy todo el mundo vive con prisas y bajo presión, y a menudo familias y escuela solo se hablan cuando hay un problema.",
+      p2: "Como docentes, lo vemos cada día: ni las familias ni la escuela deben afrontar solas los retos de los niños. Creamos espacios donde todos se conozcan, se escuchen y trabajen juntos.",
     },
     contacte: {
       title: "¿Hablamos?",
