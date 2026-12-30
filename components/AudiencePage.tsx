@@ -4,6 +4,8 @@ import Image from "next/image";
 import Link from "next/link";
 import MoreCards from "@/components/MoreCards";
 import SiteHeader from "@/components/SiteHeader";
+import SupportPath from "@/components/SupportPath";
+import TinaSchool from "@/components/TinaSchool";
 import { audiences } from "@/lib/audiences";
 import { translations } from "@/lib/translations";
 import { useLang } from "@/lib/useLang";
@@ -37,7 +39,7 @@ export default function AudiencePage({ audience }: { audience: "mestres" | "esco
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               {afa ? (
                 <>
-                  <a href="#acompanyament" className={primary}>
+                  <a href="#recorregut" className={primary}>
                     {afa.cta1}
                   </a>
                   <a href="#afas" className={secondary}>
@@ -57,7 +59,7 @@ export default function AudiencePage({ audience }: { audience: "mestres" | "esco
         </div>
       </section>
 
-      {/* Escoles: la mirada, les quatre claus per fer-la realitat i Loudo com a eina per sostenir-ho */}
+      {/* Escoles: la mirada, l'escola de la Tina, el recorregut de l'acompanyament amb les quatre claus i Loudo */}
       {afa && (
         <section id="acompanyament" className="scroll-mt-8 bg-white px-6 py-20">
           <div className="mx-auto max-w-6xl">
@@ -73,15 +75,16 @@ export default function AudiencePage({ audience }: { audience: "mestres" | "esco
               ))}
             </ul>
 
-            <div className="mt-14 rounded-[2rem] bg-[#7B5FA3] p-7 text-white md:p-10">
-              <h2 className="max-w-3xl text-2xl font-bold md:text-3xl">{afa.support.askTitle}</h2>
-              <p className="mt-4 max-w-3xl text-lg leading-8 text-white/90">{afa.support.askBody}</p>
-              <Link href="/projecte#contacte" className={`mt-7 inline-block ${secondary}`}>
-                {afa.support.cta}
-              </Link>
+            <TinaSchool lang={lang} />
+
+            <div id="recorregut" className="mt-20 scroll-mt-8">
+              <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-[#8B6FA3]">{afa.path.eyebrow}</p>
+              <h2 className="text-3xl font-bold md:text-4xl">{afa.path.title}</h2>
+              <p className="mt-6 max-w-3xl text-lg leading-8 text-[#6B5E72]">{afa.path.lead}</p>
+              <SupportPath lang={lang} />
             </div>
 
-            <h2 className="mt-16 text-3xl font-bold md:text-4xl">{afa.support.keysTitle}</h2>
+            <h3 className="mt-16 text-2xl font-bold md:text-3xl">{afa.support.keysTitle}</h3>
             <p className="mt-6 max-w-3xl text-lg leading-8 text-[#6B5E72]">{afa.support.keysLead}</p>
             <ol className="mt-10 grid gap-x-12 gap-y-10 md:grid-cols-2">
               {afa.support.keys.map((key, i) => (
@@ -90,13 +93,21 @@ export default function AudiencePage({ audience }: { audience: "mestres" | "esco
                     {i + 1}
                   </span>
                   <div>
-                    <h3 className="text-xl font-bold text-[#4B3A59]">{key.title}</h3>
+                    <h4 className="text-xl font-bold text-[#4B3A59]">{key.title}</h4>
                     <p className="mt-1 font-semibold text-[#7B5FA3]">{key.question}</p>
                     <p className="mt-2 leading-7 text-[#6B5E72]">{key.body}</p>
                   </div>
                 </li>
               ))}
             </ol>
+
+            <div className="mt-14 rounded-[2rem] bg-[#7B5FA3] p-7 text-white md:p-10">
+              <h2 className="max-w-3xl text-2xl font-bold md:text-3xl">{afa.support.askTitle}</h2>
+              <p className="mt-4 max-w-3xl text-lg leading-8 text-white/90">{afa.support.askBody}</p>
+              <Link href="/projecte#contacte" className={`mt-7 inline-block ${secondary}`}>
+                {afa.support.cta}
+              </Link>
+            </div>
 
             <div id="loudo" className="mt-16 grid scroll-mt-8 items-center gap-10 rounded-[2rem] bg-[#F3EEF7] p-7 md:grid-cols-2 md:gap-12 md:p-10">
               <div>

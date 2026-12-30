@@ -5,6 +5,8 @@ import Image from "next/image";
 import Link from "next/link";
 import PrivacyNote from "@/components/PrivacyNote";
 import SiteHeader from "@/components/SiteHeader";
+import { TinaStory } from "@/components/TinaSchool";
+import { audiences } from "@/lib/audiences";
 import { sendForm } from "@/lib/sendForm";
 import { translations } from "@/lib/translations";
 import { useLang } from "@/lib/useLang";
@@ -127,52 +129,54 @@ export default function ExperienciesPage() {
         </div>
       </section>
 
-      {/* ── EXPERIÈNCIES ───────────────────────────────────────────────── */}
+      {/* ── L'ESCOLA DE LA TINA ─────────────────────────────────────────── */}
+      <section className="bg-[#EEF6F0] px-6 py-16">
+        <div className="mx-auto max-w-3xl">
+          <h2 className="mb-8 text-3xl font-bold">{audiences[lang].escoles.tina.heading}</h2>
+          <TinaStory lang={lang} />
+        </div>
+      </section>
+
+      {/* ── EXPERIÈNCIES: només surt quan n'hi ha de publicades ─────────── */}
+      {experiences.length > 0 && (
       <section className="bg-white px-6 py-16">
         <div className="mx-auto max-w-6xl">
           <h2 className="text-3xl font-bold">{e.listTitle}</h2>
-
-          {experiences.length === 0 ? (
-            <div className="mt-8 rounded-[1.5rem] border border-dashed border-[#D5C9E0] bg-[#FAF7F2] p-10 text-center">
-              <h3 className="text-xl font-bold">{e.emptyTitle}</h3>
-              <p className="mx-auto mt-3 max-w-xl leading-7 text-[#6B5E72]">{e.emptyBody}</p>
-            </div>
-          ) : (
-            <div className={`mt-10 grid gap-8 ${experiences.length > 1 ? "md:grid-cols-2" : "max-w-3xl"}`}>
-              {experiences.map((exp) => (
-                <article key={exp.id} className="flex flex-col rounded-[1.5rem] bg-[#FAF7F2] p-7 shadow-sm">
-                  <div className="flex flex-wrap gap-2">
-                    {exp.themes.map((theme) => (
-                      <span
-                        key={theme}
-                        className="rounded-full px-3 py-1 text-xs font-bold text-white"
-                        style={{ backgroundColor: THEME_COLORS[theme] }}
-                      >
-                        {themeLabel[theme]}
-                      </span>
-                    ))}
-                  </div>
-                  <h3 className="mt-5 text-xl font-bold leading-snug">«{exp.headline}»</h3>
-                  {(exp.school || exp.town) && (
-                    <p className="mt-2 text-sm font-semibold text-[#7B5FA3]">
-                      {[exp.school, exp.town].filter(Boolean).join(" · ")}
-                    </p>
-                  )}
-                  <p className={`text-sm ${exp.school || exp.town ? "text-[#8B7F91]" : "mt-2 font-semibold text-[#7B5FA3]"}`}>
-                    {[exp.schoolType, exp.stage].filter(Boolean).join(" · ")}
+          <div className={`mt-10 grid gap-8 ${experiences.length > 1 ? "md:grid-cols-2" : "max-w-3xl"}`}>
+            {experiences.map((exp) => (
+              <article key={exp.id} className="flex flex-col rounded-[1.5rem] bg-[#FAF7F2] p-7 shadow-sm">
+                <div className="flex flex-wrap gap-2">
+                  {exp.themes.map((theme) => (
+                    <span
+                      key={theme}
+                      className="rounded-full px-3 py-1 text-xs font-bold text-white"
+                      style={{ backgroundColor: THEME_COLORS[theme] }}
+                    >
+                      {themeLabel[theme]}
+                    </span>
+                  ))}
+                </div>
+                <h3 className="mt-5 text-xl font-bold leading-snug">«{exp.headline}»</h3>
+                {(exp.school || exp.town) && (
+                  <p className="mt-2 text-sm font-semibold text-[#7B5FA3]">
+                    {[exp.school, exp.town].filter(Boolean).join(" · ")}
                   </p>
-                  <div className="mt-4 space-y-4 leading-7 text-[#6B5E72]">
-                    {exp.story.split(/\n\s*\n/).map((para, i) => (
-                      <p key={i}>{para}</p>
-                    ))}
-                  </div>
-                  <p className="mt-5 text-sm italic text-[#8B7F91]">— {exp.signature}</p>
-                </article>
-              ))}
-            </div>
-          )}
+                )}
+                <p className={`text-sm ${exp.school || exp.town ? "text-[#8B7F91]" : "mt-2 font-semibold text-[#7B5FA3]"}`}>
+                  {[exp.schoolType, exp.stage].filter(Boolean).join(" · ")}
+                </p>
+                <div className="mt-4 space-y-4 leading-7 text-[#6B5E72]">
+                  {exp.story.split(/\n\s*\n/).map((para, i) => (
+                    <p key={i}>{para}</p>
+                  ))}
+                </div>
+                <p className="mt-5 text-sm italic text-[#8B7F91]">— {exp.signature}</p>
+              </article>
+            ))}
+          </div>
         </div>
       </section>
+      )}
 
       {/* ── COMPARTIR ──────────────────────────────────────────────────── */}
       <section id="compartir" className="scroll-mt-6 px-6 py-16">

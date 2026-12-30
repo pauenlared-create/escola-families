@@ -31,9 +31,9 @@ const ca = {
       },
       {
         title: "Escoles que inspiren",
-        body: "Experiències reals d'escoles ordinàries que atenen bé la diversitat i on les famílies en formen part. Llegiu-les o expliqueu la vostra.",
+        body: "Com podria ser una escola que atengui cada infant: passeu un matí a l'escola de la Tina. I si la vostra ja ho fa, expliqueu-nos-ho.",
         href: "/experiencies",
-        cta: "Llegir experiències",
+        cta: "Coneix l'escola de la Tina",
       },
       {
         title: "FamilyAri",
@@ -78,9 +78,9 @@ const ca = {
       },
       {
         title: "Escoles que inspiren",
-        body: "Experiències reals d'escoles ordinàries, amb els mateixos recursos que les altres, que s'han organitzat d'una altra manera.",
+        body: "Un matí a l'escola de la Tina: una escola imaginada, amb els mateixos recursos que les altres, organitzada d'una altra manera.",
         href: "/experiencies",
-        cta: "Llegir experiències",
+        cta: "Coneix l'escola de la Tina",
       },
       {
         title: "Famílies que canvien escoles",
@@ -107,7 +107,7 @@ const ca = {
       askTitle: "Compartiu aquesta mirada, però no sabeu per on començar?",
       askBody: "Us ajudem a fer-la realitat. Estem preparant l'acompanyament i busquem les primeres escoles per construir-lo amb elles.",
       cta: "Parlem de la vostra escola",
-      keysTitle: "Quatre claus per fer-la realitat",
+      keysTitle: "Les quatre claus de l'acompanyament",
       keysLead: "Quan l'equip comparteix la mirada, ve la pregunta de com fer-ho. No cal canviar-ho tot de cop, i cada escola parteix del que ja fa.",
       keys: [
         { title: "El seguiment", question: "Com sabem on és cada alumne?", body: "Tutories individuals, un seguiment de cada infant compartit per l'equip i una avaluació que orienti. Va primer: abans de donar autonomia, cal saber on és cadascú." },
@@ -124,6 +124,55 @@ const ca = {
         ],
         cta: "Coneix Loudo",
       },
+    },
+    tina: {
+      title: "Com podria ser una escola de famílies, on els alumnes aprenen de manera individualitzada?",
+      heading: "Un matí a l'escola de la Tina",
+      teaser: "Passeu un matí a l'escola de la Tina.",
+      note: "La Tina no existeix: és un personatge del llibre «Famílies que canvien escoles». Però res del que fa és impossible.",
+      body: [
+        "En aquesta escola, els nens i nenes de quart, cinquè i sisè estan barrejats. No tenen una aula assignada, més enllà de les estones de cercle, les assemblees o alguna matèria concreta. L'escola està organitzada en espais (ciències, art, tecnologia, comunicació) i els alumnes s'hi mouen segons el que estan treballant. Si un espai està ple, cal anar a un altre. El pati també n'és un, i dels més potents.",
+        "Són tres quarts de nou. La Tina repassa els fulls de seguiment dels seus alumnes per veure amb qui haurà de parlar avui. A les nou comencen a arribar, alguns acompanyats de la família. En Teo, un nen amb síndrome d'Asperger, s'ha entestat a portar un tren de joguina. La Tina el saluda a ell i al seu pare, li proposa que guardi el tren a la motxilla i li pregunta si avui continuarà el projecte sobre el metro. En dos minuts, ja està encarrilat.",
+        "Després volta per l'espai, pregunta a cadascú què fa i revisen junts el full de planificació, amb els projectes en marxa i els terminis que s'han proposat. A mig matí fa tutories individuals. En segueix uns divuit, i intenta parlar amb cadascun un cop per setmana.",
+        "Avui comença amb la Júlia, que té dislèxia i TDAH i passa moltes hores a l'espai d'art perquè li encanta pintar. Fan una videotrucada de cinc minuts amb el seu pare. Explica que darrerament dorm malament, i entre tots tres pensen com pot anar a dormir més relaxada. També li proposen un treball sobre una pintora, i quedaran per revisar-lo d'aquí a dues setmanes.",
+        "Després ve l'Ibai, de sisè, que construeix un robot que llegeix codis QR i col·loca objectes en prestatgeries. Ningú de la classe en sap tant, ni tan sols la Tina. Necessitarà més temps del previst, i no passa res: modifiquen el pla i hi afegeixen un projecte de comunicació i un d'art.",
+        "Quan acaba el matí, els mestres dels tres cursos es reuneixen, com fan dues vegades per setmana, per parlar dels espais, de les necessitats que sorgeixen i dels projectes en marxa.",
+        "La Tina gairebé no fa classe, en el sentit tradicional. Observa, pregunta, revisa, orienta. La seva escola no necessita més mestres ni més diners que qualsevol altra. Necessita una altra organització, un seguiment rigorós de cada alumne i la voluntat de posar els infants al centre.",
+      ],
+      cta: "Coneix el llibre",
+    },
+    path: {
+      eyebrow: "Com us acompanyem",
+      title: "Un canvi per passos, no de cop",
+      lead: "Aquest és el recorregut que proposem a les primeres escoles. Primer es prepara l'equip i l'escola, i després arriba el canvi a l'aula, començant pels més petits de primària.",
+      now: "Curs actual",
+      next: "Curs vinent",
+      steps: [
+        {
+          when: "Des del principi",
+          title: "Acompanyament",
+          body: "Treballem amb l'equip les quatre claus del canvi, partint del que l'escola ja fa.",
+          points: ["Seguiment", "Organització", "Rols", "Comunitat"],
+        },
+        {
+          when: "Tercer trimestre",
+          title: "Introducció de Loudo",
+          body: "Els mestres la coneixen en proves i comencen a preparar-hi els projectes del curs vinent.",
+          points: ["Només per a mestres", "Sense alumnes ni famílies", "Sense dades reals d'alumnes"],
+        },
+        {
+          when: "De cara al curs vinent",
+          title: "Treball amb el claustre",
+          body: "Ho deixem tot a punt perquè el canvi no depengui d'un sol mestre.",
+          points: ["Adaptació del temari", "Preparació dels espais", "Canvis de rol"],
+        },
+        {
+          when: "Cicle inicial",
+          title: "Aprenentatge individualitzat",
+          body: "A primer i segon, cada alumne comença a treballar al seu ritme, amb els projectes que l'equip ha preparat.",
+          points: ["Cadascú parteix d'on és", "El mestre acompanya", "Loudo ajuda a fer el seguiment"],
+        },
+      ],
     },
     cta3: "Recursos per al centre",
     book: {
@@ -314,9 +363,9 @@ const es: typeof ca = {
       },
       {
         title: "Escuelas que inspiran",
-        body: "Experiencias reales de escuelas ordinarias que atienden bien la diversidad y donde las familias forman parte. Leedlas o contad la vuestra.",
+        body: "Cómo podría ser una escuela que atienda a cada niño: pasad una mañana en la escuela de Tina. Y si la vuestra ya lo hace, contádnoslo.",
         href: "/experiencies",
-        cta: "Leer experiencias",
+        cta: "Conoce la escuela de Tina",
       },
       {
         title: "FamilyAri",
@@ -361,9 +410,9 @@ const es: typeof ca = {
       },
       {
         title: "Escuelas que inspiran",
-        body: "Experiencias reales de escuelas ordinarias, con los mismos recursos que las demás, que se han organizado de otra manera.",
+        body: "Una mañana en la escuela de Tina: una escuela imaginada, con los mismos recursos que las demás, organizada de otra manera.",
         href: "/experiencies",
-        cta: "Leer experiencias",
+        cta: "Conoce la escuela de Tina",
       },
       {
         title: "Familias que cambian escuelas",
@@ -390,7 +439,7 @@ const es: typeof ca = {
       askTitle: "¿Compartís esta mirada, pero no sabéis por dónde empezar?",
       askBody: "Os ayudamos a hacerla realidad. Estamos preparando el acompañamiento y buscamos las primeras escuelas para construirlo con ellas.",
       cta: "Hablemos de vuestra escuela",
-      keysTitle: "Cuatro claves para hacerla realidad",
+      keysTitle: "Las cuatro claves del acompañamiento",
       keysLead: "Cuando el equipo comparte la mirada, llega la pregunta de cómo hacerlo. No hace falta cambiarlo todo de golpe, y cada escuela parte de lo que ya hace.",
       keys: [
         { title: "El seguimiento", question: "¿Cómo sabemos dónde está cada alumno?", body: "Tutorías individuales, un seguimiento de cada niño compartido por el equipo y una evaluación que oriente. Va primero: antes de dar autonomía, hay que saber dónde está cada uno." },
@@ -407,6 +456,55 @@ const es: typeof ca = {
         ],
         cta: "Conoce Loudo",
       },
+    },
+    tina: {
+      title: "¿Cómo podría ser una escuela de familias, donde los alumnos aprenden de manera individualizada?",
+      heading: "Una mañana en la escuela de Tina",
+      teaser: "Pasad una mañana en la escuela de Tina.",
+      note: "Tina no existe: es un personaje del libro «Familias que cambian escuelas». Pero nada de lo que hace es imposible.",
+      body: [
+        "En esta escuela, los niños y niñas de cuarto, quinto y sexto están mezclados. No tienen un aula asignada, más allá de los ratos de círculo, las asambleas o alguna materia concreta. La escuela está organizada en espacios (ciencias, arte, tecnología, comunicación) y los alumnos se mueven por ellos según lo que estén trabajando. Si un espacio está lleno, hay que ir a otro. El patio también es uno de ellos, y de los más potentes.",
+        "Son las nueve menos cuarto. Tina repasa las hojas de seguimiento de sus alumnos para ver con quién tendrá que hablar hoy. A las nueve empiezan a llegar, algunos acompañados de su familia. Teo, un niño con síndrome de Asperger, se ha empeñado en traer un tren de juguete. Tina los saluda a él y a su padre, le propone que guarde el tren en la mochila y le pregunta si hoy continuará el proyecto sobre el metro. En dos minutos, ya está encarrilado.",
+        "Después recorre el espacio, pregunta a cada uno qué hace y revisan juntos la hoja de planificación, con los proyectos en marcha y los plazos que se han propuesto. A media mañana hace tutorías individuales. Sigue a unos dieciocho alumnos, e intenta hablar con cada uno una vez por semana.",
+        "Hoy empieza con Júlia, que tiene dislexia y TDAH y pasa muchas horas en el espacio de arte porque le encanta pintar. Hacen una videollamada de cinco minutos con su padre. Explica que últimamente duerme mal, y entre los tres piensan cómo puede irse a dormir más relajada. También le proponen un trabajo sobre una pintora, y quedarán para revisarlo dentro de dos semanas.",
+        "Después viene Ibai, de sexto, que construye un robot que lee códigos QR y coloca objetos en estanterías. Nadie de la clase sabe tanto, ni siquiera Tina. Necesitará más tiempo del previsto, y no pasa nada: modifican el plan y añaden un proyecto de comunicación y uno de arte.",
+        "Cuando acaba la mañana, los maestros de los tres cursos se reúnen, como hacen dos veces por semana, para hablar de los espacios, de las necesidades que surgen y de los proyectos en marcha.",
+        "Tina casi no da clase, en el sentido tradicional. Observa, pregunta, revisa, orienta. Su escuela no necesita más maestros ni más dinero que cualquier otra. Necesita otra organización, un seguimiento riguroso de cada alumno y la voluntad de poner a los niños en el centro.",
+      ],
+      cta: "Conoce el libro",
+    },
+    path: {
+      eyebrow: "Cómo os acompañamos",
+      title: "Un cambio por pasos, no de golpe",
+      lead: "Este es el recorrido que proponemos a las primeras escuelas. Primero se preparan el equipo y la escuela, y después llega el cambio al aula, empezando por los más pequeños de primaria.",
+      now: "Curso actual",
+      next: "Próximo curso",
+      steps: [
+        {
+          when: "Desde el principio",
+          title: "Acompañamiento",
+          body: "Trabajamos con el equipo las cuatro claves del cambio, partiendo de lo que la escuela ya hace.",
+          points: ["Seguimiento", "Organización", "Roles", "Comunidad"],
+        },
+        {
+          when: "Tercer trimestre",
+          title: "Introducción de Loudo",
+          body: "Los docentes la conocen en pruebas y empiezan a preparar en ella los proyectos del próximo curso.",
+          points: ["Solo para docentes", "Sin alumnos ni familias", "Sin datos reales de alumnos"],
+        },
+        {
+          when: "De cara al próximo curso",
+          title: "Trabajo con el claustro",
+          body: "Lo dejamos todo a punto para que el cambio no dependa de un solo maestro.",
+          points: ["Adaptación del temario", "Preparación de los espacios", "Cambios de rol"],
+        },
+        {
+          when: "Ciclo inicial",
+          title: "Aprendizaje individualizado",
+          body: "En primero y segundo, cada alumno empieza a trabajar a su ritmo, con los proyectos que el equipo ha preparado.",
+          points: ["Cada uno parte de donde está", "El docente acompaña", "Loudo ayuda a hacer el seguimiento"],
+        },
+      ],
     },
     cta3: "Recursos para el centro",
     book: {
